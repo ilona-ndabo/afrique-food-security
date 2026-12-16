@@ -9,3 +9,7 @@ __pycache__/
 .venv/
 venv/
 airflow_home/
+.venv-airflow/
+.ipynb_checkpoints/
+.DS_Store
+dbt_project/.user.yml

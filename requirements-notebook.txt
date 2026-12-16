@@ -1,0 +1,7 @@
+# Pour exécuter le notebook d'analyse (en plus du pipeline et de l'application)
+-r requirements.txt
+jupyterlab>=4.0
+ipykernel>=6.29
+matplotlib>=3.8
+seaborn>=0.13
+scipy>=1.11

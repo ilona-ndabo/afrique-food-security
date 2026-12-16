@@ -1,0 +1,476 @@
+entity_key,iso3,country_name_en,country_name_fr,is_refugee_entity,sub_region,year_of_reference,data_status,has_estimate,methodology,total_population,population_analysed,share_population_analysed,phase3plus_n,phase3plus_share,phase1_share,phase2_share,phase3_share,phase4_share,phase5_share,primary_driver,secondary_driver,tertiary_driver,phase3plus_share_imputed,phase3plus_n_imputed,total_population_imputed,suspect_zero_share,outlier_iqr_share,outlier_z_share,outlier_iqr_log_n
+AGO,AGO,Angola,Angola,False,Central & Southern Africa,2016,Disponible,True,,28127721.0,12800000.0,0.46,76000.0,0.01,0.94,0.06,,,,Weather extremes,,,False,False,False,False,False,False,False
+AGO,AGO,Angola,Angola,False,Central & Southern Africa,2017,Disponible,True,,28127721.0,12800000.0,0.46,75593.0,0.01,0.94,0.05,,,,Weather extremes,,,False,False,False,False,False,False,False
+AGO,AGO,Angola,Angola,False,Central & Southern Africa,2018,Indisponible,False,Data gap,29976360.0,,,,,,,,,,,,,False,False,True,False,False,False,False
+AGO,AGO,Angola,Angola,False,Central & Southern Africa,2019,Disponible,True,IPC,31825000.0,903937.0,0.03,561836.0,0.62,0.16,0.21,0.3,0.32,0.0,Weather extremes,,,False,False,False,False,True,False,False
+AGO,AGO,Angola,Angola,False,Central & Southern Africa,2020,Disponible,True,IPC,31825000.0,903937.0,0.03,561836.0,0.62,0.16,0.21,0.3,0.32,0.0,Weather extremes,,,False,False,False,False,True,False,False
+AGO,AGO,Angola,Angola,False,Central & Southern Africa,2021,Disponible,True,IPC,32097671.0,2750124.0,0.09,1583997.0,0.58,0.18,0.25,0.42,0.15,0.0,Weather extremes,,,False,False,False,False,True,False,False
+AGO,AGO,Angola,Angola,False,Central & Southern Africa,2022,Disponible,True,IPC,32097671.0,2750124.0,0.09,1583997.0,0.58,0.18,0.25,0.42,0.15,0.0,Weather extremes,,,False,False,False,False,True,False,False
+AGO,AGO,Angola,Angola,False,Central & Southern Africa,2023,Disponible,True,FEWS NET (RM),34000000.0,34000000.0,1.0,1300000.0,0.04,,0.96,,,,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+AGO,AGO,Angola,Angola,False,Central & Southern Africa,2024,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+BDI,BDI,Burundi,Burundi,False,East Africa,2016,Disponible,True,IPC,10114505.0,9351450.0,0.92,2286033.0,0.23,0.42,0.36,0.17,0.06,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+BDI,BDI,Burundi,Burundi,False,East Africa,2017,Disponible,True,IPC,10400938.0,9758864.0,0.94,2565868.0,0.26,0.32,0.41,0.19,0.07,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+BDI,BDI,Burundi,Burundi,False,East Africa,2018,Disponible,True,IPC,11178588.0,10950595.0,0.98,1721763.0,0.16,,0.84,,,,Economic shocks,,,False,False,False,False,False,False,False
+BDI,BDI,Burundi,Burundi,False,East Africa,2019,Disponible,True,FEWS NET,11500000.0,11500000.0,1.0,200000.0,0.02,,0.98,,,,Weather extremes,,,False,False,False,False,False,False,False
+BDI,BDI,Burundi,Burundi,False,East Africa,2020,Disponible,True,IPC,11891000.0,10950595.0,0.92,1444440.0,0.13,0.51,0.36,0.13,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+BDI,BDI,Burundi,Burundi,False,East Africa,2021,Disponible,True,IPC,12495569.0,11718311.0,0.94,1613419.0,0.14,0.43,0.43,0.13,0.01,0.0,Weather extremes,,,False,False,False,False,False,False,False
+BDI,BDI,Burundi,Burundi,False,East Africa,2022,Disponible,True,IPC,12045234.0,12045234.0,1.0,1403868.0,0.12,0.58,0.3,0.12,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+BDI,BDI,Burundi,Burundi,False,East Africa,2023,Disponible,True,IPC,12288863.0,12288863.0,1.0,2322303.0,0.19,0.37,0.44,0.18,0.01,0.0,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+BDI,BDI,Burundi,Burundi,False,East Africa,2024,Disponible,True,IPC,12288863.0,12288863.0,1.0,2192906.0,0.18,0.41,0.41,0.16,0.02,0.0,Weather extremes,Economic shocks,Conflict/insecurity,False,False,False,False,False,False,False
+BDI,BDI,Burundi,Burundi,False,East Africa,2025,Disponible,True,IPC,12288863.0,12288863.0,1.0,1212374.0,0.1,0.42,0.48,0.1,0.0,0.0,Weather extremes,Economic shocks,Conflict/insecurity,False,False,False,False,False,False,False
+BEN,BEN,Benin,Bénin,False,West Africa,2016,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+BEN,BEN,Benin,Bénin,False,West Africa,2017,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+BEN,BEN,Benin,Bénin,False,West Africa,2018,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+BEN,BEN,Benin,Bénin,False,West Africa,2019,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+BEN,BEN,Benin,Bénin,False,West Africa,2020,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+BEN,BEN,Benin,Bénin,False,West Africa,2021,Disponible,True,CH,12500000.0,9003837.0,0.72,281638.0,0.03,0.81,0.16,0.03,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+BEN,BEN,Benin,Bénin,False,West Africa,2022,Hors périmètre GRFC,False,,12764104.0,,,,,,,,,,,,,False,False,True,False,False,False,False
+BEN,BEN,Benin,Bénin,False,West Africa,2023,Disponible,True,CH,13028208.0,12852279.0,0.99,547417.0,0.04,0.81,0.15,0.04,0.001,0.0,Economic shocks,Weather extremes,Conflict/insecurity,False,False,False,False,False,False,False
+BEN,BEN,Benin,Bénin,False,West Africa,2024,Indisponible,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+BFA,BFA,Burkina Faso,Burkina Faso,False,West Africa,2016,Disponible,True,CH,18936014.0,18936014.0,1.0,233319.0,0.01,0.89,0.1,0.01,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+BFA,BFA,Burkina Faso,Burkina Faso,False,West Africa,2017,Disponible,True,CH,19530672.0,19530672.0,1.0,257237.0,0.01,0.9,0.09,0.01,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+BFA,BFA,Burkina Faso,Burkina Faso,False,West Africa,2018,Disponible,True,CH,20762186.0,20139442.0,0.97,954315.0,0.05,0.82,0.13,0.04,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+BFA,BFA,Burkina Faso,Burkina Faso,False,West Africa,2019,Disponible,True,CH,21398997.0,21398997.0,1.0,1219079.0,0.06,0.77,0.17,0.06,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+BFA,BFA,Burkina Faso,Burkina Faso,False,West Africa,2020,Disponible,True,CH,21398997.0,21398997.0,1.0,3280800.0,0.15,0.6,0.24,0.13,0.02,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+BFA,BFA,Burkina Faso,Burkina Faso,False,West Africa,2021,Disponible,True,CH,22049277.0,21706163.0,0.98,2867061.0,0.13,0.65,0.22,0.12,0.02,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+BFA,BFA,Burkina Faso,Burkina Faso,False,West Africa,2022,Disponible,True,CH,21880805.0,21253895.0,0.97,3453510.0,0.16,0.59,0.25,0.13,0.03,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+BFA,BFA,Burkina Faso,Burkina Faso,False,West Africa,2023,Disponible,True,CH,22298823.0,22298826.0,1.0,3351048.0,0.15,0.62,0.23,0.12,0.027,0.002,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+BFA,BFA,Burkina Faso,Burkina Faso,False,West Africa,2024,Disponible,True,CH,22969083.0,22969083.0,1.0,2734196.0,0.12,0.65,0.23,0.1,0.02,0.0,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+BFA,BFA,Burkina Faso,Burkina Faso,False,West Africa,2025,Indisponible,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+BWA,BWA,Botswana,Botswana,False,Central & Southern Africa,2016,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+BWA,BWA,Botswana,Botswana,False,Central & Southern Africa,2017,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+BWA,BWA,Botswana,Botswana,False,Central & Southern Africa,2018,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+BWA,BWA,Botswana,Botswana,False,Central & Southern Africa,2019,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+BWA,BWA,Botswana,Botswana,False,Central & Southern Africa,2020,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+BWA,BWA,Botswana,Botswana,False,Central & Southern Africa,2021,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+BWA,BWA,Botswana,Botswana,False,Central & Southern Africa,2022,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+BWA,BWA,Botswana,Botswana,False,Central & Southern Africa,2023,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+BWA,BWA,Botswana,Botswana,False,Central & Southern Africa,2024,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+CAF,CAF,Central African Republic,République centrafricaine,False,Central & Southern Africa,2016,Disponible,True,IPC,5053330.0,5053330.0,1.0,2008856.0,0.4,,0.6,,,,Conflict/insecurity,,,False,False,False,False,False,False,False
+CAF,CAF,Central African Republic,République centrafricaine,False,Central & Southern Africa,2017,Disponible,True,IPC,5711072.0,3667906.0,0.64,1110028.0,0.3,0.28,0.41,0.22,0.09,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+CAF,CAF,Central African Republic,République centrafricaine,False,Central & Southern Africa,2018,Disponible,True,IPC,4684517.0,4442612.0,0.95,1898963.0,0.43,0.16,0.41,0.3,0.12,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+CAF,CAF,Central African Republic,République centrafricaine,False,Central & Southern Africa,2019,Disponible,True,IPC,4826000.0,4391870.0,0.91,1809109.0,0.42,0.18,0.41,0.31,0.11,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+CAF,CAF,Central African Republic,République centrafricaine,False,Central & Southern Africa,2020,Disponible,True,IPC,4830000.0,4596014.0,0.95,2362737.0,0.51,0.13,0.35,0.35,0.16,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+CAF,CAF,Central African Republic,République centrafricaine,False,Central & Southern Africa,2021,Disponible,True,IPC,4900000.0,4879385.0,1.0,2289736.0,0.47,0.2,0.33,0.34,0.13,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+CAF,CAF,Central African Republic,République centrafricaine,False,Central & Southern Africa,2022,Disponible,True,IPC,6091097.0,6091097.0,1.0,2652693.0,0.44,0.23,0.33,0.33,0.11,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+CAF,CAF,Central African Republic,République centrafricaine,False,Central & Southern Africa,2023,Disponible,True,IPC,6091097.0,6091097.0,1.0,2652693.0,0.44,0.23,0.33,0.33,0.11,0.0,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+CAF,CAF,Central African Republic,République centrafricaine,False,Central & Southern Africa,2024,Disponible,True,IPC,6128671.0,6128671.0,1.0,2534048.0,0.41,0.21,0.38,0.33,0.08,0.0,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+CAF,CAF,Central African Republic,République centrafricaine,False,Central & Southern Africa,2025,Disponible,True,IPC,6502477.0,6502477.0,1.0,2224554.0,0.34,0.29,0.37,0.27,0.07,0.0,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+CIV,CIV,Côte d'Ivoire,Côte d'Ivoire,False,West Africa,2016,Disponible,True,CH,24213621.0,19400000.0,0.8,800000.0,0.04,0.91,0.05,0.04,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+CIV,CIV,Côte d'Ivoire,Côte d'Ivoire,False,West Africa,2017,Indisponible,False,Data gap,24493954.0,,,,,,,,,,,,,False,False,True,False,False,False,False
+CIV,CIV,Côte d'Ivoire,Côte d'Ivoire,False,West Africa,2018,Disponible,True,CH,24774286.0,19752781.0,0.8,44201.0,0.0,0.85,0.15,0.0,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+CIV,CIV,Côte d'Ivoire,Côte d'Ivoire,False,West Africa,2019,Disponible,True,CH,25652962.0,19752781.0,0.77,59028.0,0.0,0.87,0.13,0.0,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+CIV,CIV,Côte d'Ivoire,Côte d'Ivoire,False,West Africa,2020,Disponible,True,CH,26453539.0,6181235.0,0.23,229552.0,0.04,0.82,0.15,0.04,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+CIV,CIV,Côte d'Ivoire,Côte d'Ivoire,False,West Africa,2021,Disponible,True,CH,27725186.0,16059751.0,0.58,944561.0,0.06,0.77,0.18,0.06,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+CIV,CIV,Côte d'Ivoire,Côte d'Ivoire,False,West Africa,2022,Hors périmètre GRFC,False,,27601718.0,,,,,,,,,,,,,False,False,True,False,False,False,False
+CIV,CIV,Côte d'Ivoire,Côte d'Ivoire,False,West Africa,2023,Disponible,True,CH,27478249.0,21811388.0,0.79,1017800.0,0.05,0.79,0.16,0.05,0.0,0.0,Economic shocks,Conflict/insecurity,,False,False,False,False,False,False,False
+CIV,CIV,Côte d'Ivoire,Côte d'Ivoire,False,West Africa,2024,Indisponible,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+CMR,CMR,Cameroon,Cameroun,False,West Africa,2016,Disponible,True,,23711472.0,9295534.0,0.38,288928.0,0.03,0.73,0.23,,,,Conflict/insecurity,,,False,False,False,False,False,False,False
+CMR,CMR,Cameroon,Cameroun,False,West Africa,2017,Disponible,True,,24393181.0,24253758.0,0.99,3873011.0,0.16,0.35,0.49,,,,Conflict/insecurity,,,False,False,False,False,False,False,False
+CMR,CMR,Cameroon,Cameroun,False,West Africa,2018,Disponible,True,CH,25076747.0,15823858.0,0.64,495050.0,0.03,0.79,0.18,0.03,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+CMR,CMR,Cameroon,Cameroun,False,West Africa,2019,Disponible,True,CH,25189253.0,16121122.0,0.64,1368372.0,0.08,0.68,0.24,0.07,0.01,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+CMR,CMR,Cameroon,Cameroun,False,West Africa,2020,Disponible,True,CH,25931269.0,25931269.0,1.0,2685039.0,0.1,0.66,0.24,0.1,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+CMR,CMR,Cameroon,Cameroun,False,West Africa,2021,Disponible,True,CH,25931269.0,25931268.0,1.0,2625472.0,0.1,0.67,0.23,0.09,0.01,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+CMR,CMR,Cameroon,Cameroun,False,West Africa,2022,Disponible,True,CH,27190906.0,27190906.0,1.0,3597014.0,0.13,0.62,0.25,0.12,0.01,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+CMR,CMR,Cameroon,Cameroun,False,West Africa,2023,Disponible,True,CH,28470215.0,27122929.0,0.95,3012103.0,0.11,0.6643,0.2247,0.0987,0.0124,0.0,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+CMR,CMR,Cameroon,Cameroun,False,West Africa,2024,Disponible,True,CH,28456069.0,28456069.0,1.0,3080145.0,0.11,0.69,0.21,0.1,0.01,0.0,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+CMR,CMR,Cameroon,Cameroun,False,West Africa,2025,Disponible,True,CH,28456069.0,28456069.0,1.0,2614180.0,0.09,0.72,0.19,0.08,0.01,0.0,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+COD,COD,"Congo, Democratic Republic of the",République démocratique du Congo,False,Central & Southern Africa,2016,Disponible,True,IPC,76197000.0,71651112.0,0.94,5895844.0,0.08,,0.92,0.08,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+COD,COD,"Congo, Democratic Republic of the",République démocratique du Congo,False,Central & Southern Africa,2017,Disponible,True,IPC,78368000.0,71719669.0,0.92,7705351.0,0.11,,0.89,0.09,0.02,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+COD,COD,"Congo, Democratic Republic of the",République démocratique du Congo,False,Central & Southern Africa,2018,Disponible,True,IPC,84930565.0,56220906.0,0.66,13141056.0,0.23,0.28,0.49,0.17,0.06,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+COD,COD,"Congo, Democratic Republic of the",République démocratique du Congo,False,Central & Southern Africa,2019,Disponible,True,IPC,86791000.0,59872947.0,0.69,15577676.0,0.26,0.29,0.45,0.19,0.07,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+COD,COD,"Congo, Democratic Republic of the",République démocratique du Congo,False,Central & Southern Africa,2020,Disponible,True,IPC,103199000.0,66665234.0,0.65,21834713.0,0.33,0.24,0.44,0.24,0.09,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+COD,COD,"Congo, Democratic Republic of the",République démocratique du Congo,False,Central & Southern Africa,2021,Disponible,True,IPC,105000000.0,96032609.0,0.91,27262321.0,0.28,0.29,0.42,0.21,0.07,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+COD,COD,"Congo, Democratic Republic of the",République démocratique du Congo,False,Central & Southern Africa,2022,Disponible,True,IPC,109569000.0,102971764.0,0.94,26429376.0,0.26,0.3,0.44,0.22,0.04,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+COD,COD,"Congo, Democratic Republic of the",République démocratique du Congo,False,Central & Southern Africa,2023,Disponible,True,IPC,109569000.0,102971764.0,0.94,25840744.0,0.25,0.29,0.45,0.22,0.03,0.0,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+COD,COD,"Congo, Democratic Republic of the",République démocratique du Congo,False,Central & Southern Africa,2024,Disponible,True,IPC,118153541.0,115881715.0,0.98,25552751.0,0.22,0.34,0.44,0.19,0.03,0.0,Conflict/insecurity,Economic shocks,,False,False,False,False,False,False,False
+COD,COD,"Congo, Democratic Republic of the",République démocratique du Congo,False,Central & Southern Africa,2025,Disponible,True,IPC,118153541.0,115881715.0,0.98,27747028.0,0.24,0.32,0.44,0.21,0.03,0.0,Conflict/insecurity,Economic shocks,,False,False,False,False,False,False,False
+COG,COG,Congo,Congo,False,Central & Southern Africa,2016,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COG,COG,Congo,Congo,False,Central & Southern Africa,2017,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COG,COG,Congo,Congo,False,Central & Southern Africa,2018,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COG,COG,Congo,Congo,False,Central & Southern Africa,2019,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COG,COG,Congo,Congo,False,Central & Southern Africa,2020,Indisponible,False,Data gap,,,,,,,,,,,Weather extremes,,,False,False,False,False,False,False,False
+COG,COG,Congo,Congo,False,Central & Southern Africa,2021,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COG,COG,Congo,Congo,False,Central & Southern Africa,2022,Indisponible,False,Data gap,,,,,,,,,,,Conflict/insecurity,,,False,False,False,False,False,False,False
+COG,COG,Congo,Congo,False,Central & Southern Africa,2023,Disponible,True,CARI,6220626.0,6220626.0,1.0,1903512.0,0.31,,0.69,,,,Weather extremes,Economic shocks,Conflict/insecurity,False,False,False,False,False,False,False
+COG,COG,Congo,Congo,False,Central & Southern Africa,2024,Disponible,True,CARI,6220626.0,6220626.0,1.0,1794396.0,0.31,,0.71,,,,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+COG,COG,Congo,Congo,False,Central & Southern Africa,2025,Indisponible,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COG-REFUGEES,COG,Congo,Congo,True,Central & Southern Africa,2016,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COG-REFUGEES,COG,Congo,Congo,True,Central & Southern Africa,2017,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COG-REFUGEES,COG,Congo,Congo,True,Central & Southern Africa,2018,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COG-REFUGEES,COG,Congo,Congo,True,Central & Southern Africa,2019,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COG-REFUGEES,COG,Congo,Congo,True,Central & Southern Africa,2020,Disponible,True,,5518099.0,253826.0,0.05,127265.0,0.5,,0.5,,,,Weather extremes,,,False,False,False,False,False,False,False
+COG-REFUGEES,COG,Congo,Congo,True,Central & Southern Africa,2021,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COG-REFUGEES,COG,Congo,Congo,True,Central & Southern Africa,2022,Disponible,True,CARI,59930.0,59930.0,1.0,38715.0,0.65,,,,,,Conflict/insecurity,,,False,False,False,False,False,False,False
+COG-REFUGEES,COG,Congo,Congo,True,Central & Southern Africa,2023,Disponible,True,CARI,59930.0,56465.0,0.94,36499.0,0.65,,0.35,,,,Weather extremes,Weather extremes,,False,False,False,False,False,False,False
+COG-REFUGEES,COG,Congo,Congo,True,Central & Southern Africa,2024,Disponible,True,CARI,202411.0,202411.0,1.0,152856.0,0.76,,0.24,,,,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+COG-REFUGEES,COG,Congo,Congo,True,Central & Southern Africa,2025,Indisponible,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COM,COM,Comoros,Comores,False,Central & Southern Africa,2016,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COM,COM,Comoros,Comores,False,Central & Southern Africa,2017,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COM,COM,Comoros,Comores,False,Central & Southern Africa,2018,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COM,COM,Comoros,Comores,False,Central & Southern Africa,2019,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COM,COM,Comoros,Comores,False,Central & Southern Africa,2020,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COM,COM,Comoros,Comores,False,Central & Southern Africa,2021,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COM,COM,Comoros,Comores,False,Central & Southern Africa,2022,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COM,COM,Comoros,Comores,False,Central & Southern Africa,2023,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+COM,COM,Comoros,Comores,False,Central & Southern Africa,2024,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+CPV,CPV,Cabo Verde,Cap-Vert,False,West Africa,2016,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+CPV,CPV,Cabo Verde,Cap-Vert,False,West Africa,2017,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+CPV,CPV,Cabo Verde,Cap-Vert,False,West Africa,2018,Disponible,True,CH,551873.0,544126.0,0.99,20828.0,0.04,0.76,0.2,0.04,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,True
+CPV,CPV,Cabo Verde,Cap-Vert,False,West Africa,2019,Disponible,True,CH,550153.0,481156.0,0.87,9871.0,0.02,0.85,0.13,0.02,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,True
+CPV,CPV,Cabo Verde,Cap-Vert,False,West Africa,2020,Disponible,True,CH,556857.0,481155.0,0.86,10012.0,0.02,0.84,0.14,0.02,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,True
+CPV,CPV,Cabo Verde,Cap-Vert,False,West Africa,2021,Indisponible,False,Data gap,520242.0,,,,,,,,,,,,,False,False,True,False,False,False,False
+CPV,CPV,Cabo Verde,Cap-Vert,False,West Africa,2022,Disponible,True,CH,483627.0,483627.0,1.0,46093.0,0.1,0.62,0.29,0.09,0.01,0.0,Economic shocks,,,False,False,False,False,False,False,False
+CPV,CPV,Cabo Verde,Cap-Vert,False,West Africa,2023,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+CPV,CPV,Cabo Verde,Cap-Vert,False,West Africa,2024,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+DJI,DJI,Djibouti,Djibouti,False,East Africa,2016,Disponible,True,IPC,900000.0,900000.0,1.0,196910.0,0.22,,0.78,,,,Economic shocks,,,False,False,False,False,False,False,False
+DJI,DJI,Djibouti,Djibouti,False,East Africa,2017,Disponible,True,IPC,927000.0,283517.0,0.31,130828.0,0.46,0.38,0.16,0.3,0.16,0.0,Weather extremes,,,False,False,False,False,False,False,False
+DJI,DJI,Djibouti,Djibouti,False,East Africa,2018,Disponible,True,,927000.0,287370.0,0.31,157100.0,0.55,0.06,0.39,,,,Weather extremes,,,False,False,False,False,True,False,False
+DJI,DJI,Djibouti,Djibouti,False,East Africa,2019,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+DJI,DJI,Djibouti,Djibouti,False,East Africa,2020,Disponible,True,IPC,1117143.0,1117143.0,1.0,154979.0,0.14,0.6,0.26,0.12,0.02,0.0,Economic shocks,,,False,False,False,False,False,False,False
+DJI,DJI,Djibouti,Djibouti,False,East Africa,2021,Disponible,True,IPC,1117143.0,1117143.0,1.0,194197.0,0.17,0.48,0.35,0.15,0.02,0.0,Economic shocks,,,False,False,False,False,False,False,False
+DJI,DJI,Djibouti,Djibouti,False,East Africa,2022,Disponible,True,IPC,1181675.0,1181675.0,1.0,192168.0,0.16,0.49,0.35,0.15,0.01,0.0,Economic shocks,,,False,False,False,False,False,False,False
+DJI,DJI,Djibouti,Djibouti,False,East Africa,2023,Disponible,True,IPC,1181675.0,1181675.0,1.0,285413.0,0.24,0.42,0.34,0.16,0.08,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+DJI,DJI,Djibouti,Djibouti,False,East Africa,2024,Disponible,True,IPC,1181675.0,1181675.0,1.0,285000.0,0.24,0.36,0.4,0.2,0.04,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+DJI,DJI,Djibouti,Djibouti,False,East Africa,2025,Disponible,True,IPC,1181675.0,1181675.0,1.0,229662.0,0.2,0.4,0.41,0.15,0.05,0.0,,,,False,False,False,False,False,False,False
+ERI,ERI,Eritrea,Érythrée,False,East Africa,2016,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+ERI,ERI,Eritrea,Érythrée,False,East Africa,2017,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+ERI,ERI,Eritrea,Érythrée,False,East Africa,2018,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+ERI,ERI,Eritrea,Érythrée,False,East Africa,2019,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+ERI,ERI,Eritrea,Érythrée,False,East Africa,2020,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+ERI,ERI,Eritrea,Érythrée,False,East Africa,2021,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+ERI,ERI,Eritrea,Érythrée,False,East Africa,2022,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+ERI,ERI,Eritrea,Érythrée,False,East Africa,2023,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+ERI,ERI,Eritrea,Érythrée,False,East Africa,2024,Indisponible,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+ETH,ETH,Ethiopia,Éthiopie,False,East Africa,2016,Disponible,True,,102900000.0,102900000.0,1.0,9700000.0,0.09,0.83,0.08,,,,Weather extremes,,,False,False,False,False,False,False,False
+ETH,ETH,Ethiopia,Éthiopie,False,East Africa,2017,Disponible,True,,94725275.0,86200000.0,0.91,8500000.0,0.1,,0.83,,,,Weather extremes,,,False,False,False,False,False,False,False
+ETH,ETH,Ethiopia,Éthiopie,False,East Africa,2018,Disponible,True,,96527523.0,96527523.0,1.0,8100000.0,0.08,,0.83,,,,Weather extremes,,,False,False,False,False,False,False,False
+ETH,ETH,Ethiopia,Éthiopie,False,East Africa,2019,Disponible,True,IPC,112079000.0,28727077.0,0.26,7966980.0,0.27,0.37,0.35,0.21,0.06,0.0,Weather extremes,,,False,False,False,False,False,False,False
+ETH,ETH,Ethiopia,Éthiopie,False,East Africa,2020,Disponible,True,IPC,114964000.0,52987400.0,0.46,8609537.0,0.16,0.54,0.83,0.14,0.03,0.0,Economic shocks,,,False,False,False,False,False,False,False
+ETH,ETH,Ethiopia,Éthiopie,False,East Africa,2021,Disponible,True,IPC,114964000.0,56346877.0,0.49,16756349.0,0.3,0.4,0.31,0.21,0.08,0.01,Conflict/insecurity,,,False,False,False,False,False,False,False
+ETH,ETH,Ethiopia,Éthiopie,False,East Africa,2022,Disponible,True,,114964000.0,114964000.0,1.0,23610000.0,0.21,,0.83,,,,Weather extremes,,,False,False,False,False,False,False,False
+ETH,ETH,Ethiopia,Éthiopie,False,East Africa,2023,Disponible,True,FEWS NET,115000000.0,115000000.0,1.0,19700000.0,0.17,,0.83,,,,Weather extremes,Conflict/insecurity,Economic shocks,False,False,False,False,False,False,False
+ETH,ETH,Ethiopia,Éthiopie,False,East Africa,2024,Disponible,True,FEWS NET,114200000.0,114200000.0,1.0,22000000.0,0.19,,0.81,,,,Weather extremes,Conflict/insecurity,Economic shocks,False,False,False,False,False,False,False
+ETH,ETH,Ethiopia,Éthiopie,False,East Africa,2025,Indisponible,False,No†consensus data are available for Ethiopia,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GAB,GAB,Gabon,Gabon,False,Central & Southern Africa,2016,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GAB,GAB,Gabon,Gabon,False,Central & Southern Africa,2017,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GAB,GAB,Gabon,Gabon,False,Central & Southern Africa,2018,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GAB,GAB,Gabon,Gabon,False,Central & Southern Africa,2019,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GAB,GAB,Gabon,Gabon,False,Central & Southern Africa,2020,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GAB,GAB,Gabon,Gabon,False,Central & Southern Africa,2021,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GAB,GAB,Gabon,Gabon,False,Central & Southern Africa,2022,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GAB,GAB,Gabon,Gabon,False,Central & Southern Africa,2023,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GAB,GAB,Gabon,Gabon,False,Central & Southern Africa,2024,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GHA,GHA,Ghana,Ghana,False,West Africa,2016,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GHA,GHA,Ghana,Ghana,False,West Africa,2017,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GHA,GHA,Ghana,Ghana,False,West Africa,2018,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GHA,GHA,Ghana,Ghana,False,West Africa,2019,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GHA,GHA,Ghana,Ghana,False,West Africa,2020,Indisponible,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GHA,GHA,Ghana,Ghana,False,West Africa,2021,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GHA,GHA,Ghana,Ghana,False,West Africa,2022,Disponible,True,CH,30800000.0,13675438.0,0.44,823103.0,0.06,0.75,0.19,0.06,0.002,0.0,Economic shocks,,,False,False,False,False,False,False,False
+GHA,GHA,Ghana,Ghana,False,West Africa,2023,Indisponible,False,Data gap,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GHA,GHA,Ghana,Ghana,False,West Africa,2024,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GIN,GIN,Guinea,Guinée,False,West Africa,2016,Disponible,True,CH,11930984.0,8861680.0,0.74,90707.0,0.01,0.83,0.16,0.01,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+GIN,GIN,Guinea,Guinée,False,West Africa,2017,Disponible,True,CH,12092000.0,9365524.0,0.77,285585.0,0.03,0.75,0.22,0.03,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+GIN,GIN,Guinea,Guinée,False,West Africa,2018,Disponible,True,CH,10008594.0,9999930.0,1.0,90957.0,0.01,0.9,0.09,0.01,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+GIN,GIN,Guinea,Guinée,False,West Africa,2019,Disponible,True,CH,13427191.0,10070393.0,0.75,286553.0,0.03,0.83,0.14,0.03,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+GIN,GIN,Guinea,Guinée,False,West Africa,2020,Disponible,True,CH,12559623.0,10259827.0,0.82,630706.0,0.06,0.75,0.19,0.06,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+GIN,GIN,Guinea,Guinée,False,West Africa,2021,Disponible,True,CH,13334324.0,11115573.0,0.83,683633.0,0.06,0.74,0.2,0.06,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+GIN,GIN,Guinea,Guinée,False,West Africa,2022,Disponible,True,CH,13261638.0,11165931.0,0.84,1219288.0,0.11,0.55,0.34,0.11,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+GIN,GIN,Guinea,Guinée,False,West Africa,2023,Disponible,True,CH,13531906.0,11469685.0,0.85,709515.0,0.06,0.71,0.23,0.06,0.001,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+GIN,GIN,Guinea,Guinée,False,West Africa,2024,Disponible,True,CH,13931737.0,13931737.0,1.0,1025135.0,0.07,0.7,0.23,0.07,0.0,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+GIN,GIN,Guinea,Guinée,False,West Africa,2025,Disponible,True,CH,14363931.0,14048921.0,0.98,1821316.0,0.13,0.62,0.25,0.12,0.01,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+GMB,GMB,Gambia,Gambie,False,West Africa,2016,Disponible,True,CH,2039000.0,1920098.0,0.94,64287.0,0.03,0.76,0.2,0.03,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+GMB,GMB,Gambia,Gambie,False,West Africa,2017,Disponible,True,CH,1978000.0,1687132.0,0.85,111645.0,0.07,0.7,0.23,0.07,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+GMB,GMB,Gambia,Gambie,False,West Africa,2018,Disponible,True,CH,2163765.0,1790903.0,0.83,102086.0,0.06,0.73,0.21,0.06,0.002,0.0,Weather extremes,,,False,False,False,False,False,False,False
+GMB,GMB,Gambia,Gambie,False,West Africa,2019,Disponible,True,CH,2203910.0,1961480.0,0.89,187564.0,0.1,0.68,0.23,0.1,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+GMB,GMB,Gambia,Gambie,False,West Africa,2020,Disponible,True,CH,2455843.0,2455843.0,1.0,136586.0,0.06,0.72,0.23,0.06,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+GMB,GMB,Gambia,Gambie,False,West Africa,2021,Disponible,True,CH,2542054.0,2455839.0,0.97,113720.0,0.05,0.76,0.2,0.05,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+GMB,GMB,Gambia,Gambie,False,West Africa,2022,Disponible,True,CH,2444250.0,2444250.0,1.0,207666.0,0.08,0.68,0.24,0.08,0.003,0.0,Economic shocks,,,False,False,False,False,False,False,False
+GMB,GMB,Gambia,Gambie,False,West Africa,2023,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GMB,GMB,Gambia,Gambie,False,West Africa,2024,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GNB,GNB,Guinea-Bissau,Guinée-Bissau,False,West Africa,2016,Disponible,True,CH,1888429.0,1142909.0,0.61,66203.0,0.06,0.72,0.22,0.06,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+GNB,GNB,Guinea-Bissau,Guinée-Bissau,False,West Africa,2017,Disponible,True,CH,1771000.0,1201259.0,0.68,32544.0,0.03,0.73,0.24,0.03,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+GNB,GNB,Guinea-Bissau,Guinée-Bissau,False,West Africa,2018,Disponible,True,CH,1897376.0,1225986.0,0.65,13899.0,0.01,0.88,0.11,0.01,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,True
+GNB,GNB,Guinea-Bissau,Guinée-Bissau,False,West Africa,2019,Disponible,True,CH,2025884.0,1276307.0,0.63,131170.0,0.1,0.64,0.26,0.1,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+GNB,GNB,Guinea-Bissau,Guinée-Bissau,False,West Africa,2020,Disponible,True,CH,2064265.0,1276411.0,0.62,153132.0,0.12,0.52,0.36,0.12,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+GNB,GNB,Guinea-Bissau,Guinée-Bissau,False,West Africa,2021,Disponible,True,CH,2064265.0,1319425.0,0.64,100582.0,0.08,0.71,0.22,0.08,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+GNB,GNB,Guinea-Bissau,Guinée-Bissau,False,West Africa,2022,Hors périmètre GRFC,False,,1969946.0,,,,,,,,,,,,,False,False,True,False,False,False,False
+GNB,GNB,Guinea-Bissau,Guinée-Bissau,False,West Africa,2023,Hors périmètre GRFC,False,,1875626.0,,,,,,,,,,,,,False,False,True,False,False,False,False
+GNB,GNB,Guinea-Bissau,Guinée-Bissau,False,West Africa,2024,Disponible,True,CH,1781307.0,1781307.0,1.0,117294.0,0.07,0.73,0.2,0.07,0.0,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+GNB,GNB,Guinea-Bissau,Guinée-Bissau,False,West Africa,2025,Disponible,True,CH,1816450.0,1816450.0,1.0,146034.0,0.08,0.71,0.2,0.08,0.0,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+GNQ,GNQ,Equatorial Guinea,Guinée équatoriale,False,Central & Southern Africa,2016,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GNQ,GNQ,Equatorial Guinea,Guinée équatoriale,False,Central & Southern Africa,2017,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GNQ,GNQ,Equatorial Guinea,Guinée équatoriale,False,Central & Southern Africa,2018,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GNQ,GNQ,Equatorial Guinea,Guinée équatoriale,False,Central & Southern Africa,2019,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GNQ,GNQ,Equatorial Guinea,Guinée équatoriale,False,Central & Southern Africa,2020,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GNQ,GNQ,Equatorial Guinea,Guinée équatoriale,False,Central & Southern Africa,2021,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GNQ,GNQ,Equatorial Guinea,Guinée équatoriale,False,Central & Southern Africa,2022,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GNQ,GNQ,Equatorial Guinea,Guinée équatoriale,False,Central & Southern Africa,2023,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+GNQ,GNQ,Equatorial Guinea,Guinée équatoriale,False,Central & Southern Africa,2024,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+KEN,KEN,Kenya,Kenya,False,East Africa,2016,Disponible,True,IPC,47236000.0,11123392.0,0.24,1254600.0,0.11,,0.89,,,,Weather extremes,,,False,False,False,False,False,False,False
+KEN,KEN,Kenya,Kenya,False,East Africa,2017,Disponible,True,IPC,47236000.0,13626390.0,0.29,3400000.0,0.25,,0.75,0.21,0.04,0.0,Weather extremes,,,False,False,False,False,False,False,False
+KEN,KEN,Kenya,Kenya,False,East Africa,2018,Disponible,True,FEWS NET,46300000.0,46300000.0,1.0,2550000.0,0.06,,0.94,,,,Weather extremes,,,False,False,False,False,False,False,False
+KEN,KEN,Kenya,Kenya,False,East Africa,2019,Disponible,True,IPC,52574000.0,13881444.0,0.26,3096614.0,0.22,0.34,0.43,0.2,0.03,0.0,Weather extremes,,,False,False,False,False,False,False,False
+KEN,KEN,Kenya,Kenya,False,East Africa,2020,Disponible,True,IPC,53771000.0,17909824.0,0.33,1883261.0,0.1,0.54,0.35,0.08,0.02,0.0,Economic shocks,,,False,False,False,False,False,False,False
+KEN,KEN,Kenya,Kenya,False,East Africa,2021,Disponible,True,IPC,54986000.0,15152179.0,0.28,2366237.0,0.16,0.5,0.35,0.13,0.02,0.0,Weather extremes,,,False,False,False,False,False,False,False
+KEN,KEN,Kenya,Kenya,False,East Africa,2022,Disponible,True,IPC,54986000.0,14834569.0,0.27,4354545.0,0.29,0.36,0.34,0.21,0.08,0.0,Weather extremes,,,False,False,False,False,False,False,False
+KEN,KEN,Kenya,Kenya,False,East Africa,2023,Disponible,True,IPC,51525602.0,16618409.0,0.32,5438215.0,0.32,0.32,0.36,0.25,0.07,0.0,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+KEN,KEN,Kenya,Kenya,False,East Africa,2024,Disponible,True,IPC,52428000.0,16617000.0,0.32,1931900.0,0.12,0.55,0.33,0.1,0.02,0.0,Weather extremes,Economic shocks,Conflict/insecurity,False,False,False,False,False,False,False
+KEN,KEN,Kenya,Kenya,False,East Africa,2025,Disponible,True,IPC,52428000.0,16617000.0,0.32,2823350.0,0.17,0.43,0.4,0.15,0.02,0.0,Weather extremes,Economic shocks,Conflict/insecurity,False,False,False,False,False,False,False
+LBR,LBR,Liberia,Libéria,False,West Africa,2016,Disponible,True,CH,4615222.0,4197432.0,0.91,52960.0,0.01,0.8,0.18,0.01,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+LBR,LBR,Liberia,Libéria,False,West Africa,2017,Disponible,True,CH,4713125.0,4197432.0,0.89,15434.0,0.0,0.87,0.09,0.0,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,True
+LBR,LBR,Liberia,Libéria,False,West Africa,2018,Disponible,True,CH,4853516.0,4243477.0,0.87,43489.0,0.01,0.84,0.15,0.01,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+LBR,LBR,Liberia,Libéria,False,West Africa,2019,Disponible,True,CH,4999499.0,4349564.0,0.87,41411.0,0.01,0.81,0.19,0.01,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+LBR,LBR,Liberia,Libéria,False,West Africa,2020,Disponible,True,CH,5170000.0,4568298.0,0.88,450735.0,0.1,0.66,0.24,0.09,0.01,0.0,Economic shocks,,,False,False,False,False,False,False,False
+LBR,LBR,Liberia,Libéria,False,West Africa,2021,Disponible,True,CH,5170000.0,4714178.0,0.91,939381.0,0.2,0.48,0.32,0.16,0.03,0.0,Economic shocks,,,False,False,False,False,False,False,False
+LBR,LBR,Liberia,Libéria,False,West Africa,2022,Disponible,True,CH,4799779.0,4799779.0,1.0,373230.0,0.08,0.71,0.21,0.08,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+LBR,LBR,Liberia,Libéria,False,West Africa,2023,Disponible,True,CH,4799779.0,4799779.0,1.0,531268.0,0.11,0.6,0.29,0.11,0.004,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+LBR,LBR,Liberia,Libéria,False,West Africa,2024,Disponible,True,CH,4799779.0,4799779.0,1.0,531268.0,0.11,0.6,0.29,0.11,0.004,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+LBR,LBR,Liberia,Libéria,False,West Africa,2025,Indisponible,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+LSO,LSO,Lesotho,Lesotho,False,Central & Southern Africa,2016,Disponible,True,IPC,1942008.0,1412131.0,0.73,510257.0,0.36,0.3,0.33,0.25,0.11,0.0,Weather extremes,,,False,False,False,False,False,False,False
+LSO,LSO,Lesotho,Lesotho,False,Central & Southern Africa,2017,Disponible,True,IPC,1942008.0,1412131.0,0.73,345569.0,0.24,0.46,0.3,0.16,0.08,0.0,Weather extremes,,,False,False,False,False,False,False,False
+LSO,LSO,Lesotho,Lesotho,False,Central & Southern Africa,2018,Disponible,True,IPC,2272021.0,1454255.0,0.64,273667.0,0.19,0.48,0.33,0.16,0.03,0.0,Weather extremes,,,False,False,False,False,False,False,False
+LSO,LSO,Lesotho,Lesotho,False,Central & Southern Africa,2019,Disponible,True,IPC,2293000.0,1455255.0,0.63,433727.0,0.3,0.32,0.38,0.25,0.05,0.0,Weather extremes,,,False,False,False,False,False,False,False
+LSO,LSO,Lesotho,Lesotho,False,Central & Southern Africa,2020,Disponible,True,IPC,2008801.0,1465150.0,0.73,582169.0,0.4,0.28,0.33,0.33,0.07,0.0,Economic shocks,,,False,False,False,False,False,False,False
+LSO,LSO,Lesotho,Lesotho,False,Central & Southern Africa,2021,Disponible,True,IPC,2008801.0,1465150.0,0.73,582169.0,0.4,0.28,0.33,0.33,0.07,0.0,Economic shocks,,,False,False,False,False,False,False,False
+LSO,LSO,Lesotho,Lesotho,False,Central & Southern Africa,2022,Disponible,True,IPC,2100000.0,1475113.0,0.7,337511.0,0.23,0.41,0.36,0.21,0.02,0.0,Economic shocks,,,False,False,False,False,False,False,False
+LSO,LSO,Lesotho,Lesotho,False,Central & Southern Africa,2023,Disponible,True,IPC,2116424.0,1495243.0,0.71,324847.0,0.22,0.42,0.36,0.22,0.0,0.0,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+LSO,LSO,Lesotho,Lesotho,False,Central & Southern Africa,2024,Disponible,True,IPC,2208490.0,1505411.0,0.68,402757.0,0.27,0.37,0.36,0.25,0.02,0.0,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+LSO,LSO,Lesotho,Lesotho,False,Central & Southern Africa,2025,Disponible,True,IPC,2208490.0,1505411.0,0.68,334692.0,0.22,0.38,0.4,0.22,0.0,0.0,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+MDG,MDG,Madagascar,Madagascar,False,Central & Southern Africa,2016,Disponible,True,IPC,23662120.0,1631545.0,0.07,848659.0,0.52,0.16,0.32,0.32,0.2,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MDG,MDG,Madagascar,Madagascar,False,Central & Southern Africa,2017,Disponible,True,IPC,24301024.0,2999494.0,0.12,1522468.0,0.51,0.19,0.22,0.38,0.13,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MDG,MDG,Madagascar,Madagascar,False,Central & Southern Africa,2018,Disponible,True,IPC,24301024.0,2999494.0,0.12,1522468.0,0.51,0.19,0.22,0.38,0.13,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MDG,MDG,Madagascar,Madagascar,False,Central & Southern Africa,2019,Disponible,True,IPC,26262000.0,4601075.0,0.18,1306975.0,0.28,0.43,0.29,0.2,0.08,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MDG,MDG,Madagascar,Madagascar,False,Central & Southern Africa,2020,Disponible,True,IPC,25680342.0,3908628.0,0.15,1062712.0,0.27,0.3,0.42,0.22,0.05,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MDG,MDG,Madagascar,Madagascar,False,Central & Southern Africa,2021,Disponible,True,IPC,27891778.0,4414391.0,0.16,1642643.0,0.37,0.22,0.41,0.28,0.09,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MDG,MDG,Madagascar,Madagascar,False,Central & Southern Africa,2022,Disponible,True,IPC,29042000.0,6230078.0,0.21,2225075.0,0.36,0.24,0.4,0.32,0.04,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MDG,MDG,Madagascar,Madagascar,False,Central & Southern Africa,2023,Disponible,True,IPC,29042000.0,6230078.0,0.21,2225075.0,0.36,0.24,0.4,0.32,0.04,0.0,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+MDG,MDG,Madagascar,Madagascar,False,Central & Southern Africa,2024,Disponible,True,IPC,30759605.0,7732732.0,0.25,1706929.0,0.22,0.34,0.44,0.2,0.02,0.0,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+MDG,MDG,Madagascar,Madagascar,False,Central & Southern Africa,2025,Disponible,True,IPC,30759605.0,10607145.0,0.34,1944786.0,0.18,0.35,0.47,0.18,0.0,0.0,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+MLI,MLI,Mali,Mali,False,West Africa,2016,Disponible,True,CH,18717617.0,18343082.0,0.98,240661.0,0.01,0.89,0.1,0.01,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+MLI,MLI,Mali,Mali,False,West Africa,2017,Disponible,True,CH,18876001.0,18876001.0,1.0,600778.0,0.03,0.8,0.17,0.03,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+MLI,MLI,Mali,Mali,False,West Africa,2018,Disponible,True,CH,19419003.0,18876001.0,0.97,932651.0,0.05,0.77,0.18,0.05,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+MLI,MLI,Mali,Mali,False,West Africa,2019,Disponible,True,CH,20537000.0,20537000.0,1.0,648330.0,0.03,0.83,0.14,0.03,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+MLI,MLI,Mali,Mali,False,West Africa,2020,Disponible,True,CH,20875431.0,20537000.0,0.98,1340741.0,0.07,0.76,0.18,0.06,0.01,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+MLI,MLI,Mali,Mali,False,West Africa,2021,Disponible,True,CH,21112000.0,21112001.0,1.0,1307073.0,0.06,0.74,0.19,0.06,0.003,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+MLI,MLI,Mali,Mali,False,West Africa,2022,Disponible,True,CH,21696914.0,21696914.0,1.0,1841067.0,0.08,0.71,0.2,0.08,0.007,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+MLI,MLI,Mali,Mali,False,West Africa,2023,Disponible,True,CH,22293390.0,22293392.0,1.0,1262079.0,0.06,0.76,0.18,0.05,0.003,0.0001,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+MLI,MLI,Mali,Mali,False,West Africa,2024,Disponible,True,CH,22900622.0,22900622.0,1.0,1370248.0,0.06,0.76,0.18,0.05,0.01,0.0001,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+MLI,MLI,Mali,Mali,False,West Africa,2025,Disponible,True,CH,23519325.0,23519325.0,1.0,1518035.0,0.06,0.76,0.17,0.06,0.003,0.0001,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+MOZ,MOZ,Mozambique,Mozambique,False,Central & Southern Africa,2016,Disponible,True,IPC,26423623.0,12451985.0,0.47,1910536.0,0.15,0.51,0.33,0.12,0.03,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MOZ,MOZ,Mozambique,Mozambique,False,Central & Southern Africa,2017,Disponible,True,IPC,26423623.0,12451986.0,0.47,3149619.0,0.25,0.46,0.29,0.18,0.08,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MOZ,MOZ,Mozambique,Mozambique,False,Central & Southern Africa,2018,Disponible,True,IPC,30528673.0,28785007.0,0.94,1780512.0,0.06,0.67,0.27,0.05,0.02,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MOZ,MOZ,Mozambique,Mozambique,False,Central & Southern Africa,2019,Disponible,True,IPC,27909798.0,4983961.0,0.18,1689408.0,0.34,0.34,0.32,0.29,0.05,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MOZ,MOZ,Mozambique,Mozambique,False,Central & Southern Africa,2020,Disponible,True,IPC,30066648.0,18143069.0,0.6,2674922.0,0.15,0.37,0.48,0.13,0.02,0.0,Economic shocks,,,False,False,False,False,False,False,False
+MOZ,MOZ,Mozambique,Mozambique,False,Central & Southern Africa,2021,Disponible,True,IPC,30066648.0,18143069.0,0.6,2914056.0,0.16,0.38,0.46,0.15,0.01,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+MOZ,MOZ,Mozambique,Mozambique,False,Central & Southern Africa,2022,Disponible,True,IPC,31966572.0,31966572.0,1.0,3146423.0,0.1,0.5,0.4,0.09,0.01,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+MOZ,MOZ,Mozambique,Mozambique,False,Central & Southern Africa,2023,Disponible,True,IPC,32419747.0,15829933.0,0.49,3289565.0,0.2,0.42,0.37,0.19,0.01,0.0,Conflict/insecurity,Weather extremes,Economic shocks,False,False,False,False,False,False,False
+MOZ,MOZ,Mozambique,Mozambique,False,Central & Southern Africa,2024,Disponible,True,IPC,33244414.0,20273959.0,0.61,4890227.0,0.24,0.44,0.32,0.2,0.04,0.0,Weather extremes,Conflict/insecurity,Economic shocks,False,False,False,False,False,False,False
+MOZ,MOZ,Mozambique,Mozambique,False,Central & Southern Africa,2025,Disponible,True,IPC,33244414.0,20273959.0,0.61,4890227.0,0.24,0.44,0.32,0.2,0.04,0.0,Weather extremes,Conflict/insecurity,Economic shocks,False,False,False,False,False,False,False
+MRT,MRT,Mauritania,Mauritanie,False,West Africa,2016,Disponible,True,CH,4166463.0,3735019.0,0.9,118851.0,0.03,0.84,0.13,0.03,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+MRT,MRT,Mauritania,Mauritanie,False,West Africa,2017,Disponible,True,CH,4182000.0,3893774.0,0.93,281157.0,0.07,0.7,0.23,0.06,0.01,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+MRT,MRT,Mauritania,Mauritanie,False,West Africa,2018,Disponible,True,CH,4540068.0,3984231.0,0.88,538446.0,0.14,0.62,0.24,0.13,0.01,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MRT,MRT,Mauritania,Mauritanie,False,West Africa,2019,Disponible,True,CH,4686602.0,4077344.0,0.87,606647.0,0.15,0.57,0.28,0.14,0.01,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MRT,MRT,Mauritania,Mauritanie,False,West Africa,2020,Disponible,True,CH,4173077.0,4173047.0,1.0,609180.0,0.15,0.66,0.19,0.13,0.02,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MRT,MRT,Mauritania,Mauritanie,False,West Africa,2021,Disponible,True,CH,4271197.0,4271197.0,1.0,484151.0,0.11,0.68,0.21,0.11,0.0051,0.0,Economic shocks,,,False,False,False,False,False,False,False
+MRT,MRT,Mauritania,Mauritanie,False,West Africa,2022,Disponible,True,CH,4359275.0,4359275.0,1.0,878920.0,0.2,0.47,0.33,0.18,0.0191,0.0,Economic shocks,,,False,False,False,False,False,False,False
+MRT,MRT,Mauritania,Mauritanie,False,West Africa,2023,Disponible,True,CH,3543688.0,3543688.0,1.0,472274.0,0.13,0.63,0.23,0.13,0.008,0.0,Economic shocks,Weather extremes,Conflict/insecurity,False,False,False,False,False,False,False
+MRT,MRT,Mauritania,Mauritanie,False,West Africa,2024,Disponible,True,CH,4581886.0,4581886.0,1.0,656652.0,0.14,0.6,0.26,0.14,0.01,0.0,Economic shocks,Weather extremes,Conflict/insecurity,False,False,False,False,False,False,False
+MRT,MRT,Mauritania,Mauritanie,False,West Africa,2025,Disponible,True,CH,4927532.0,4927532.0,1.0,590452.0,0.12,0.63,0.25,0.12,0.0,0.0,Economic shocks,Weather extremes,Conflict/insecurity,False,False,False,False,False,False,False
+MUS,MUS,Mauritius,Maurice,False,Central & Southern Africa,2016,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+MUS,MUS,Mauritius,Maurice,False,Central & Southern Africa,2017,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+MUS,MUS,Mauritius,Maurice,False,Central & Southern Africa,2018,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+MUS,MUS,Mauritius,Maurice,False,Central & Southern Africa,2019,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+MUS,MUS,Mauritius,Maurice,False,Central & Southern Africa,2020,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+MUS,MUS,Mauritius,Maurice,False,Central & Southern Africa,2021,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+MUS,MUS,Mauritius,Maurice,False,Central & Southern Africa,2022,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+MUS,MUS,Mauritius,Maurice,False,Central & Southern Africa,2023,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+MUS,MUS,Mauritius,Maurice,False,Central & Southern Africa,2024,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+MWI,MWI,Malawi,Malawi,False,Central & Southern Africa,2016,Disponible,True,,16800000.0,14500000.0,0.86,6700000.0,0.46,,0.54,,,,Weather extremes,,,False,False,False,False,False,False,False
+MWI,MWI,Malawi,Malawi,False,Central & Southern Africa,2017,Disponible,True,FEWS NET,18771580.0,18771580.0,1.0,5100000.0,0.27,0.61,0.12,,,,Weather extremes,,,False,False,False,False,False,False,False
+MWI,MWI,Malawi,Malawi,False,Central & Southern Africa,2018,Disponible,True,IPC,18771580.0,15329133.0,0.82,3306405.0,0.22,0.46,0.33,0.19,0.03,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MWI,MWI,Malawi,Malawi,False,Central & Southern Africa,2019,Disponible,True,IPC,18771580.0,15329133.0,0.82,3306391.0,0.22,0.46,0.33,0.19,0.03,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MWI,MWI,Malawi,Malawi,False,Central & Southern Africa,2020,Disponible,True,IPC,19718415.0,17677952.0,0.9,2549703.0,0.14,0.51,0.35,0.14,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+MWI,MWI,Malawi,Malawi,False,Central & Southern Africa,2021,Disponible,True,IPC,19718415.0,17677952.0,0.9,2642540.0,0.15,0.5,0.35,0.14,0.01,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MWI,MWI,Malawi,Malawi,False,Central & Southern Africa,2022,Disponible,True,IPC,19348953.0,19317465.0,1.0,3822502.0,0.2,0.45,0.35,0.2,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+MWI,MWI,Malawi,Malawi,False,Central & Southern Africa,2023,Disponible,True,IPC,19692000.0,19692000.0,1.0,4402000.0,0.22,0.47,0.31,0.21,0.01,0.0,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+MWI,MWI,Malawi,Malawi,False,Central & Southern Africa,2024,Disponible,True,IPC,20270568.0,20270568.0,1.0,5692123.0,0.28,0.39,0.33,0.26,0.02,0.0,Weather extremes,Economic shocks,Conflict/insecurity,False,False,False,False,False,False,False
+MWI,MWI,Malawi,Malawi,False,Central & Southern Africa,2025,Disponible,True,IPC,20270568.0,20270568.0,1.0,5692123.0,0.28,0.39,0.33,0.26,0.02,0.0,Weather extremes,Economic shocks,Conflict/insecurity,False,False,False,False,False,False,False
+NAM,NAM,Namibia,Namibie,False,Central & Southern Africa,2016,Disponible,True,,2323352.0,1300000.0,0.56,596000.0,0.46,0.44,0.1,,,,Weather extremes,,,False,False,False,False,False,False,False
+NAM,NAM,Namibia,Namibie,False,Central & Southern Africa,2017,Disponible,True,,2405680.0,1300000.0,0.54,596000.0,0.46,0.44,0.1,,,,Weather extremes,,,False,False,False,False,False,False,False
+NAM,NAM,Namibia,Namibie,False,Central & Southern Africa,2018,Hors périmètre GRFC,False,,2450340.0,,,,,,,,,,,,,False,False,True,False,False,False,False
+NAM,NAM,Namibia,Namibie,False,Central & Southern Africa,2019,Disponible,True,IPC,2495000.0,2413643.0,0.97,429274.0,0.18,0.47,0.35,0.18,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+NAM,NAM,Namibia,Namibie,False,Central & Southern Africa,2020,Disponible,True,IPC,2541000.0,2256200.0,0.89,440610.0,0.2,0.52,0.29,0.19,0.01,0.0,Economic shocks,,,False,False,False,False,False,False,False
+NAM,NAM,Namibia,Namibie,False,Central & Southern Africa,2021,Disponible,True,IPC,2550226.0,2550226.0,1.0,750313.0,0.3,0.38,0.33,0.25,0.05,0.0,Economic shocks,,,False,False,False,False,False,False,False
+NAM,NAM,Namibia,Namibie,False,Central & Southern Africa,2022,Disponible,True,IPC,2550226.0,2550226.0,1.0,750313.0,0.3,0.37,0.33,0.25,0.05,0.0,Economic shocks,,,False,False,False,False,False,False,False
+NAM,NAM,Namibia,Namibie,False,Central & Southern Africa,2023,Disponible,True,IPC,2642000.0,2642000.0,1.0,695000.0,0.26,0.38,0.36,0.24,0.02,0.0,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+NAM,NAM,Namibia,Namibie,False,Central & Southern Africa,2024,Disponible,True,IPC,3022401.0,3022401.0,1.0,1255642.0,0.41,0.32,0.26,0.38,0.03,0.0,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+NAM,NAM,Namibia,Namibie,False,Central & Southern Africa,2025,Disponible,True,IPC,3022401.0,3022401.0,1.0,1255642.0,0.41,0.32,0.26,0.38,0.03,0.0,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+NER,NER,Niger,Niger,False,West Africa,2016,Disponible,True,CH,20715285.0,18044597.0,0.87,326697.0,0.02,0.84,0.14,0.02,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+NER,NER,Niger,Niger,False,West Africa,2017,Disponible,True,CH,19897000.0,18044497.0,0.91,1312813.0,0.07,0.68,0.24,0.07,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+NER,NER,Niger,Niger,False,West Africa,2018,Disponible,True,CH,22127491.0,20881967.0,0.94,802855.0,0.04,0.72,0.24,0.04,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+NER,NER,Niger,Niger,False,West Africa,2019,Disponible,True,CH,21915357.0,21915357.0,1.0,1444905.0,0.07,0.73,0.2,0.06,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+NER,NER,Niger,Niger,False,West Africa,2020,Disponible,True,CH,23049096.0,22140083.0,0.96,2012367.0,0.09,0.68,0.23,0.09,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+NER,NER,Niger,Niger,False,West Africa,2021,Disponible,True,CH,24933140.0,24933140.0,1.0,2578385.0,0.1,0.66,0.23,0.1,0.006,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+NER,NER,Niger,Niger,False,West Africa,2022,Disponible,True,CH,24933140.0,24933140.0,1.0,4402406.0,0.18,0.53,0.29,0.16,0.0171,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+NER,NER,Niger,Niger,False,West Africa,2023,Disponible,True,CH,25879767.0,25879765.0,1.0,3279031.0,0.13,0.59,0.28,0.12,0.006,0.0,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+NER,NER,Niger,Niger,False,West Africa,2024,Disponible,True,CH,26154898.0,26154898.0,1.0,3436892.0,0.13,0.59,0.28,0.13,0.005,0.0,Conflict/insecurity,Weather extremes,Economic shocks,False,False,False,False,False,False,False
+NER,NER,Niger,Niger,False,West Africa,2025,Disponible,True,CH,27320164.0,27320164.0,1.0,2220926.0,0.08,0.69,0.23,0.08,0.004,0.0,Conflict/insecurity,Weather extremes,Economic shocks,False,False,False,False,False,False,False
+NGA,NGA,Nigeria,Nigéria,False,West Africa,2016,Disponible,True,CH,186987563.0,91969254.0,0.49,8081077.0,0.09,0.71,0.2,0.07,0.02,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+NGA,NGA,Nigeria,Nigéria,False,West Africa,2017,Disponible,True,CH,181182000.0,94536210.0,0.52,8926182.0,0.09,0.69,0.22,0.08,0.02,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+NGA,NGA,Nigeria,Nigéria,False,West Africa,2018,Disponible,True,CH,195875237.0,98570394.0,0.5,5289761.0,0.05,0.72,0.23,0.05,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+NGA,NGA,Nigeria,Nigéria,False,West Africa,2019,Disponible,True,CH,200962000.0,103665605.0,0.52,4997836.0,0.05,0.77,0.18,0.04,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+NGA,NGA,Nigeria,Nigéria,False,West Africa,2020,Disponible,True,CH,212102550.0,103248931.0,0.49,9206125.0,0.09,0.68,0.23,0.08,0.01,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+NGA,NGA,Nigeria,Nigéria,False,West Africa,2021,Disponible,True,CH,219463862.0,159253322.0,0.73,12936583.0,0.08,0.7,0.22,0.08,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+NGA,NGA,Nigeria,Nigéria,False,West Africa,2022,Disponible,True,CH,219463862.0,159066021.0,0.72,19453305.0,0.12,0.62,0.26,0.11,0.01,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+NGA,NGA,Nigeria,Nigéria,False,West Africa,2023,Disponible,True,CH,213401323.0,193612894.0,0.91,24861152.0,0.13,0.54,0.33,0.12,0.006,0.0,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+NGA,NGA,Nigeria,Nigéria,False,West Africa,2024,Disponible,True,CH,229154217.0,200345877.0,0.87,31758164.0,0.16,0.43,0.41,0.15,0.005,0.0,Conflict/insecurity,Weather extremes,Economic shocks,False,False,False,False,False,False,False
+NGA,NGA,Nigeria,Nigéria,False,West Africa,2025,Disponible,True,CH,232679478.0,206654553.0,0.89,30624499.0,0.15,0.41,0.45,0.14,0.01,0.0,Conflict/insecurity,Weather extremes,Economic shocks,False,False,False,False,False,False,False
+RWA,RWA,Rwanda,Rwanda,False,East Africa,2016,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+RWA,RWA,Rwanda,Rwanda,False,East Africa,2017,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+RWA,RWA,Rwanda,Rwanda,False,East Africa,2018,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+RWA,RWA,Rwanda,Rwanda,False,East Africa,2019,Disponible,True,FEWS NET (RM),12600000.0,12600000.0,1.0,120000.0,0.01,,0.99,,,,Conflict/insecurity,,,False,False,False,False,False,False,False
+RWA,RWA,Rwanda,Rwanda,False,East Africa,2020,Indisponible,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+RWA,RWA,Rwanda,Rwanda,False,East Africa,2021,Disponible,True,,,113893.0,,36911.0,0.32,,0.68,,,,Conflict/insecurity,,,False,False,False,False,False,False,False
+RWA,RWA,Rwanda,Rwanda,False,East Africa,2022,Indisponible,False,Data not meeting GRFC technical requirements,,,,,,,,,,,,,,False,False,False,False,False,False,False
+RWA,RWA,Rwanda,Rwanda,False,East Africa,2023,Indisponible,False,Data not meeting GRFC technical requirements,,,,,,,,,,,,,,False,False,False,False,False,False,False
+RWA,RWA,Rwanda,Rwanda,False,East Africa,2024,Indisponible,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+SDN,SDN,Sudan,Soudan,False,East Africa,2016,Disponible,True,IPC,41823493.0,37127057.0,0.89,4415355.0,0.12,0.56,0.33,0.12,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+SDN,SDN,Sudan,Soudan,False,East Africa,2017,Disponible,True,IPC,42778077.0,42778077.0,1.0,3845806.0,0.09,0.62,0.29,0.09,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+SDN,SDN,Sudan,Soudan,False,East Africa,2018,Disponible,True,IPC,43874985.0,43874985.0,1.0,6175799.0,0.14,0.55,0.31,0.13,0.01,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SDN,SDN,Sudan,Soudan,False,East Africa,2019,Disponible,True,IPC,42813000.0,41934359.0,0.98,5852810.0,0.14,0.58,0.28,0.11,0.02,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SDN,SDN,Sudan,Soudan,False,East Africa,2020,Disponible,True,IPC,45319635.0,45198109.0,1.0,9578685.0,0.21,0.44,0.35,0.16,0.05,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SDN,SDN,Sudan,Soudan,False,East Africa,2021,Disponible,True,IPC,46796616.0,46568825.0,1.0,9769621.0,0.21,0.44,0.35,0.15,0.06,0.0,Weather extremes,,,False,False,False,False,False,False,False
+SDN,SDN,Sudan,Soudan,False,East Africa,2022,Disponible,True,IPC,47881435.0,47881435.0,1.0,11653068.0,0.24,0.39,0.37,0.18,0.06,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SDN,SDN,Sudan,Soudan,False,East Africa,2023,Disponible,True,IPC,48579711.0,48579711.0,1.0,20293352.0,0.42,0.23,0.35,0.29,0.13,0.0,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+SDN,SDN,Sudan,Soudan,False,East Africa,2024,Disponible,True,IPC,47208125.0,47208125.0,1.0,25597400.0,0.54,0.14,0.32,0.34,0.18,0.02,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,True,False,False
+SDN,SDN,Sudan,Soudan,False,East Africa,2025,Disponible,True,IPC,47528425.0,47528425.0,1.0,24630048.0,0.51,0.16,0.33,0.33,0.17,0.01,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+SEN,SEN,Senegal,Sénégal,False,West Africa,2016,Disponible,True,CH,15589485.0,11907105.0,0.76,345049.0,0.03,0.79,0.18,0.03,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SEN,SEN,Senegal,Sénégal,False,West Africa,2017,Disponible,True,CH,14977000.0,12392042.0,0.83,829193.0,0.07,0.64,0.29,0.07,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SEN,SEN,Senegal,Sénégal,False,West Africa,2018,Disponible,True,CH,16198267.0,12531179.0,0.77,751130.0,0.06,0.68,0.26,0.06,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+SEN,SEN,Senegal,Sénégal,False,West Africa,2019,Disponible,True,CH,16239277.0,13153814.0,0.81,359646.0,0.03,0.84,0.14,0.03,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+SEN,SEN,Senegal,Sénégal,False,West Africa,2020,Disponible,True,CH,16705589.0,16705590.0,1.0,766725.0,0.05,0.75,0.21,0.05,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+SEN,SEN,Senegal,Sénégal,False,West Africa,2021,Disponible,True,CH,17215426.0,17215426.0,1.01,488048.0,0.03,0.79,0.18,0.03,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SEN,SEN,Senegal,Sénégal,False,West Africa,2022,Disponible,True,CH,17738771.0,17738771.0,1.0,881276.0,0.05,0.73,0.22,0.05,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SEN,SEN,Senegal,Sénégal,False,West Africa,2023,Disponible,True,CH,17875937.0,17875937.0,1.0,1263286.0,0.07,0.69,0.24,0.07,0.003,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+SEN,SEN,Senegal,Sénégal,False,West Africa,2024,Disponible,True,CH,19075965.0,19075965.0,1.0,892310.0,0.05,0.78,0.17,0.04,0.003,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+SEN,SEN,Senegal,Sénégal,False,West Africa,2025,Disponible,True,CH,19075965.0,19075965.0,1.0,1313642.0,0.07,0.7,0.23,0.06,0.005,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+SLE,SLE,Sierra Leone,Sierra Leone,False,West Africa,2016,Disponible,True,CH,6592102.0,6369763.0,0.97,159003.0,0.02,0.85,0.12,0.02,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SLE,SLE,Sierra Leone,Sierra Leone,False,West Africa,2017,Disponible,True,CH,7237000.0,6428567.0,0.89,92290.0,0.01,0.81,0.18,0.01,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+SLE,SLE,Sierra Leone,Sierra Leone,False,West Africa,2018,Disponible,True,CH,7684970.0,6622480.0,0.86,106831.0,0.02,0.76,0.23,0.02,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+SLE,SLE,Sierra Leone,Sierra Leone,False,West Africa,2019,Disponible,True,CH,8065730.0,8065730.0,1.0,347934.0,0.04,0.63,0.33,0.04,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SLE,SLE,Sierra Leone,Sierra Leone,False,West Africa,2020,Disponible,True,CH,8260417.0,8260417.0,1.0,1304985.0,0.16,0.35,0.49,0.15,0.01,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SLE,SLE,Sierra Leone,Sierra Leone,False,West Africa,2021,Disponible,True,CH,8450407.0,8100318.0,0.96,1762535.0,0.22,0.43,0.35,0.21,0.01,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SLE,SLE,Sierra Leone,Sierra Leone,False,West Africa,2022,Disponible,True,CH,8605845.0,8605845.0,1.0,1605719.0,0.19,0.4,0.42,0.18,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SLE,SLE,Sierra Leone,Sierra Leone,False,West Africa,2023,Disponible,True,CH,7541421.0,7541421.0,1.0,1180823.0,0.157,0.46,0.39,0.15,0.005,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SLE,SLE,Sierra Leone,Sierra Leone,False,West Africa,2024,Disponible,True,CH,7703563.0,7703563.0,1.0,1569895.0,0.204,0.39,0.4,0.2,0.004,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+SLE,SLE,Sierra Leone,Sierra Leone,False,West Africa,2025,Disponible,True,CH,8739886.0,8739886.0,1.0,1222304.0,0.14,0.55,0.31,0.13,0.01,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+SOM,SOM,Somalia,Somalie,False,East Africa,2016,Disponible,True,IPC,12327530.0,12327530.0,1.0,2912000.0,0.24,0.49,0.27,0.2,0.04,0.0,Weather extremes,,,False,False,False,False,False,False,False
+SOM,SOM,Somalia,Somalie,False,East Africa,2017,Disponible,True,IPC,12327529.0,12327529.0,1.0,3310000.0,0.27,0.5,0.23,0.2,0.07,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+SOM,SOM,Somalia,Somalie,False,East Africa,2018,Disponible,True,IPC,12327530.0,12327529.0,1.0,2728000.0,0.22,0.56,0.22,0.18,0.04,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+SOM,SOM,Somalia,Somalie,False,East Africa,2019,Disponible,True,IPC,12327530.0,12327530.0,1.0,2094000.0,0.17,0.49,0.34,0.13,0.04,0.0,Weather extremes,,,False,False,False,False,False,False,False
+SOM,SOM,Somalia,Somalie,False,East Africa,2020,Disponible,True,IPC,12327530.0,12327530.0,1.0,2105000.0,0.17,0.59,0.24,0.14,0.03,0.0,Weather extremes,,,False,False,False,False,False,False,False
+SOM,SOM,Somalia,Somalie,False,East Africa,2021,Disponible,True,IPC,15737176.0,15737176.0,1.0,3465690.0,0.22,0.54,0.24,0.18,0.04,0.0,Weather extremes,,,False,False,False,False,False,False,False
+SOM,SOM,Somalia,Somalie,False,East Africa,2022,Disponible,True,IPC,16955258.0,16955256.0,1.0,5594290.0,0.33,0.49,0.18,0.23,0.09,0.01,Weather extremes,,,False,False,False,False,False,False,False
+SOM,SOM,Somalia,Somalie,False,East Africa,2023,Disponible,True,IPC,16955266.0,16955266.0,1.0,6583230.0,0.39,0.42,0.19,0.28,0.11,0.002,Weather extremes,Conflict/insecurity,Economic shocks,False,False,False,False,False,False,False
+SOM,SOM,Somalia,Somalie,False,East Africa,2024,Disponible,True,IPC,18706931.0,18706931.0,1.0,4388110.0,0.23,0.42,0.35,0.18,0.05,0.0,Weather extremes,Conflict/insecurity,Economic shocks,False,False,False,False,False,False,False
+SOM,SOM,Somalia,Somalie,False,East Africa,2025,Disponible,True,IPC,19280850.0,19280850.0,1.0,4551000.0,0.24,0.4,0.36,0.2,0.04,0.0,Weather extremes,Conflict/insecurity,Economic shocks,False,False,False,False,False,False,False
+SSD,SSD,South Sudan,Soudan du Sud,False,East Africa,2016,Disponible,True,IPC,12311845.0,11845855.0,0.96,4935000.0,0.41,0.25,0.35,0.32,0.09,0.01,Conflict/insecurity,,,False,False,False,False,False,False,False
+SSD,SSD,South Sudan,Soudan du Sud,False,East Africa,2017,Disponible,True,IPC,12311845.0,11880000.0,0.96,6075000.0,0.49,0.18,0.3,0.36,0.14,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+SSD,SSD,South Sudan,Soudan du Sud,False,East Africa,2018,Disponible,True,IPC,10971513.0,10350874.0,0.94,6062000.0,0.59,0.1,0.31,0.42,0.16,0.0,Conflict/insecurity,,,False,False,False,False,True,False,False
+SSD,SSD,South Sudan,Soudan du Sud,False,East Africa,2019,Disponible,True,IPC,11385139.0,11385139.0,1.0,6956000.0,0.61,0.1,0.28,0.45,0.16,0.0,Conflict/insecurity,,,False,False,False,False,True,False,False
+SSD,SSD,South Sudan,Soudan du Sud,False,East Africa,2020,Disponible,True,IPC,11703111.0,11703111.0,1.0,6480000.0,0.55,0.17,0.28,0.4,0.15,0.0,Conflict/insecurity,,,False,False,False,False,True,False,False
+SSD,SSD,South Sudan,Soudan du Sud,False,East Africa,2021,Disponible,True,IPC,12060000.0,12001787.0,1.0,7189000.0,0.6,0.14,0.26,0.39,0.2,0.01,Conflict/insecurity,,,False,False,False,False,True,False,False
+SSD,SSD,South Sudan,Soudan du Sud,False,East Africa,2022,Disponible,True,IPC,12400000.0,12348961.0,1.0,7744000.0,0.63,0.14,0.24,0.39,0.23,0.01,Economic shocks,,,False,False,False,False,True,False,False
+SSD,SSD,South Sudan,Soudan du Sud,False,East Africa,2023,Disponible,True,IPC,12400000.0,12374205.0,1.0,7764000.0,0.63,0.12,0.25,0.39,0.23,0.003,Economic shocks,Conflict/insecurity,Weather extremes,False,False,False,False,True,False,False
+SSD,SSD,South Sudan,Soudan du Sud,False,East Africa,2024,Disponible,True,IPC,12613120.0,12613120.0,1.0,7099000.0,0.56,0.16,0.28,0.37,0.19,0.006,Economic shocks,Conflict/insecurity,Weather extremes,False,False,False,False,True,False,False
+SSD,SSD,South Sudan,Soudan du Sud,False,East Africa,2025,Disponible,True,IPC,13596551.0,13596551.0,1.0,7731603.0,0.57,0.14,0.29,0.38,0.18,0.006,Economic shocks,Conflict/insecurity,Weather extremes,False,False,False,False,True,False,False
+STP,STP,Sao Tome and Principe,Sao Tomé-et-Principe,False,Central & Southern Africa,2016,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+STP,STP,Sao Tome and Principe,Sao Tomé-et-Principe,False,Central & Southern Africa,2017,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+STP,STP,Sao Tome and Principe,Sao Tomé-et-Principe,False,Central & Southern Africa,2018,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+STP,STP,Sao Tome and Principe,Sao Tomé-et-Principe,False,Central & Southern Africa,2019,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+STP,STP,Sao Tome and Principe,Sao Tomé-et-Principe,False,Central & Southern Africa,2020,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+STP,STP,Sao Tome and Principe,Sao Tomé-et-Principe,False,Central & Southern Africa,2021,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+STP,STP,Sao Tome and Principe,Sao Tomé-et-Principe,False,Central & Southern Africa,2022,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+STP,STP,Sao Tome and Principe,Sao Tomé-et-Principe,False,Central & Southern Africa,2023,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+STP,STP,Sao Tome and Principe,Sao Tomé-et-Principe,False,Central & Southern Africa,2024,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+SWZ,SWZ,Eswatini,Eswatini,False,Central & Southern Africa,2016,Disponible,True,IPC,1112996.0,910543.0,0.81,350069.0,0.38,0.29,0.31,0.31,0.09,0.0,Weather extremes,,,False,False,False,False,False,False,False
+SWZ,SWZ,Eswatini,Eswatini,False,Central & Southern Africa,2017,Disponible,True,IPC,1112996.0,901527.0,0.81,350070.0,0.39,0.29,0.32,0.31,0.08,0.0,Weather extremes,,,False,False,False,False,False,False,False
+SWZ,SWZ,Eswatini,Eswatini,False,Central & Southern Africa,2018,Disponible,True,IPC,1120092.0,949824.0,0.85,246639.0,0.23,0.42,0.32,0.15,0.07,0.0,Weather extremes,,,False,False,False,False,False,False,False
+SWZ,SWZ,Eswatini,Eswatini,False,Central & Southern Africa,2019,Disponible,True,IPC,1133522.0,943835.0,0.83,232373.0,0.25,0.36,0.39,0.2,0.05,0.0,Weather extremes,,,False,False,False,False,False,False,False
+SWZ,SWZ,Eswatini,Eswatini,False,Central & Southern Africa,2020,Disponible,True,IPC,1146903.0,1129155.0,0.98,366261.0,0.32,0.34,0.34,0.27,0.05,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SWZ,SWZ,Eswatini,Eswatini,False,Central & Southern Africa,2021,Disponible,True,IPC,1160000.0,1129155.0,0.97,347422.0,0.3,0.31,0.38,0.25,0.05,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SWZ,SWZ,Eswatini,Eswatini,False,Central & Southern Africa,2022,Disponible,True,IPC,1174517.0,1171233.0,1.0,335804.0,0.29,0.39,0.32,0.24,0.04,0.0,Economic shocks,,,False,False,False,False,False,False,False
+SWZ,SWZ,Eswatini,Eswatini,False,Central & Southern Africa,2023,Disponible,True,IPC,1188391.0,1188391.0,1.0,282836.0,0.24,0.4,0.36,0.23,0.01,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+SWZ,SWZ,Eswatini,Eswatini,False,Central & Southern Africa,2024,Disponible,True,IPC,1204835.0,1204835.0,1.0,303725.0,0.25,0.37,0.38,0.22,0.03,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+SWZ,SWZ,Eswatini,Eswatini,False,Central & Southern Africa,2025,Disponible,True,IPC,1204835.0,1204835.0,1.0,303725.0,0.25,0.37,0.38,0.22,0.03,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+TCD,TCD,Chad,Tchad,False,West Africa,2016,Disponible,True,CH,14988418.0,12903715.0,0.86,1052436.0,0.08,0.71,0.21,0.08,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+TCD,TCD,Chad,Tchad,False,West Africa,2017,Disponible,True,CH,14009000.0,13005810.0,0.93,897408.0,0.07,0.73,0.2,0.07,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+TCD,TCD,Chad,Tchad,False,West Africa,2018,Disponible,True,CH,15353184.0,13855374.0,0.9,990706.0,0.07,0.72,0.21,0.07,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+TCD,TCD,Chad,Tchad,False,West Africa,2019,Disponible,True,CH,15758821.0,14340527.0,0.91,640874.0,0.04,0.77,0.19,0.04,0.0,0.04,Conflict/insecurity,,,False,False,False,False,False,False,False
+TCD,TCD,Chad,Tchad,False,West Africa,2020,Disponible,True,CH,16244513.0,14640810.0,0.9,1017358.0,0.07,0.72,0.21,0.06,0.01,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+TCD,TCD,Chad,Tchad,False,West Africa,2021,Disponible,True,CH,16700000.0,15375866.0,0.92,1778630.0,0.12,0.67,0.22,0.1,0.01,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+TCD,TCD,Chad,Tchad,False,West Africa,2022,Disponible,True,CH,16818391.0,15800189.0,0.94,2098861.0,0.13,0.61,0.25,0.13,0.01,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+TCD,TCD,Chad,Tchad,False,West Africa,2023,Disponible,True,CH,18036709.0,18036709.0,1.0,2284392.0,0.13,0.65,0.22,0.11,0.01,0.0,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+TCD,TCD,Chad,Tchad,False,West Africa,2024,Disponible,True,CH,18675547.0,17141911.0,0.92,3364453.0,0.2,0.51,0.29,0.17,0.03,0.0,Conflict/insecurity,Weather extremes,Economic shocks,False,False,False,False,False,False,False
+TCD,TCD,Chad,Tchad,False,West Africa,2025,Disponible,True,CH,18675547.0,17673968.0,0.95,3307709.0,0.19,0.52,0.29,0.17,0.02,0.0,Conflict/insecurity,Weather extremes,Economic shocks,False,False,False,False,False,False,False
+TGO,TGO,Togo,Togo,False,West Africa,2016,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+TGO,TGO,Togo,Togo,False,West Africa,2017,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+TGO,TGO,Togo,Togo,False,West Africa,2018,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+TGO,TGO,Togo,Togo,False,West Africa,2019,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+TGO,TGO,Togo,Togo,False,West Africa,2020,Disponible,True,CH,7528000.0,5768550.0,0.77,281500.0,0.05,0.73,0.22,0.05,0.0,0.0,Economic shocks,,,False,False,False,False,False,False,False
+TGO,TGO,Togo,Togo,False,West Africa,2021,Hors périmètre GRFC,False,,7936000.0,,,,,,,,,,,,,False,False,True,False,False,False,False
+TGO,TGO,Togo,Togo,False,West Africa,2022,Disponible,True,CH,8344000.0,6056287.0,0.73,568661.0,0.09,0.68,0.23,0.09,0.01,0.0,Economic shocks,,,False,False,False,False,False,False,False
+TGO,TGO,Togo,Togo,False,West Africa,2023,Disponible,True,CH,8344000.0,6056287.0,0.73,487319.0,0.08,0.68,0.22,0.07,0.006,0.0,Economic shocks,Conflict/insecurity,Weather extremes,False,False,False,False,False,False,False
+TGO,TGO,Togo,Togo,False,West Africa,2024,Disponible,True,CH,8667033.0,6324160.0,0.73,621723.0,0.1,0.7,0.21,0.1,0.0,0.0,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+TGO,TGO,Togo,Togo,False,West Africa,2025,Disponible,True,CH,8667033.0,6324160.0,0.73,624560.0,0.1,0.69,0.21,0.1,0.0,0.0,Conflict/insecurity,Economic shocks,Weather extremes,False,False,False,False,False,False,False
+TZA,TZA,"Tanzania, United Republic of",Tanzanie,False,Central & Southern Africa,2016,Disponible,True,,54401802.0,35800000.0,0.66,359000.0,0.01,,0.99,,,,Weather extremes,,,False,False,False,False,False,False,False
+TZA,TZA,"Tanzania, United Republic of",Tanzanie,False,Central & Southern Africa,2017,Disponible,True,IPC,58021360.0,14988178.0,0.26,250000.0,0.0,,0.98,0.0,0.02,0.0,Weather extremes,,,False,False,False,False,False,False,False
+TZA,TZA,"Tanzania, United Republic of",Tanzanie,False,Central & Southern Africa,2018,Indisponible,False,Data gap,58013180.0,,,,,,,,,,,,,False,False,True,False,False,False,False
+TZA,TZA,"Tanzania, United Republic of",Tanzanie,False,Central & Southern Africa,2019,Disponible,True,IPC,58005000.0,4839520.0,0.08,985278.0,0.2,0.45,0.34,0.16,0.05,0.0,Weather extremes,,,False,False,False,False,False,False,False
+TZA,TZA,"Tanzania, United Republic of",Tanzanie,False,Central & Southern Africa,2020,Disponible,True,IPC,58005000.0,4839520.0,0.08,985278.0,0.2,0.45,0.34,0.16,0.05,0.0,Weather extremes,,,False,False,False,False,False,False,False
+TZA,TZA,"Tanzania, United Republic of",Tanzanie,False,Central & Southern Africa,2021,Disponible,True,IPC,57637628.0,3404354.0,0.06,437243.0,0.13,0.64,0.23,0.12,0.01,0.0,Weather extremes,,,False,False,False,False,False,False,False
+TZA,TZA,"Tanzania, United Republic of",Tanzanie,False,Central & Southern Africa,2022,Disponible,True,IPC,61741120.0,10506240.0,0.17,1110784.0,0.1,0.58,0.31,0.1,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+TZA,TZA,"Tanzania, United Republic of",Tanzanie,False,Central & Southern Africa,2023,Disponible,True,IPC,61741120.0,10506240.0,0.17,1110784.0,0.1,0.58,0.31,0.1,0.002,0.0,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+TZA,TZA,"Tanzania, United Republic of",Tanzanie,False,Central & Southern Africa,2024,Disponible,True,IPC,59851347.0,7087011.0,0.12,900001.0,0.13,0.56,0.31,0.13,0.0,0.0,Weather extremes,Economic shocks,Pests and diseases,False,False,False,False,False,False,False
+TZA,TZA,"Tanzania, United Republic of",Tanzanie,False,Central & Southern Africa,2025,Disponible,True,IPC,61741120.0,4832431.0,0.08,466225.0,0.1,0.65,0.25,0.1,0.0,0.0,Weather extremes,Economic shocks,Pests and diseases,False,False,False,False,False,False,False
+UGA,UGA,Uganda,Ouganda,False,East Africa,2016,Disponible,True,IPC,40145000.0,37240450.0,0.93,390165.0,0.01,0.83,0.16,0.01,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+UGA,UGA,Uganda,Ouganda,False,East Africa,2017,Disponible,True,IPC,40145000.0,35035700.0,0.87,1586184.0,0.05,0.69,0.26,0.05,0.0,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+UGA,UGA,Uganda,Ouganda,False,East Africa,2018,Disponible,True,FEWS NET,40000000.0,40000000.0,1.0,1100000.0,0.03,,0.97,,,,Weather extremes,,,False,False,False,False,False,False,False
+UGA,UGA,Uganda,Ouganda,False,East Africa,2019,Disponible,True,FEWS NET,40000000.0,40000000.0,1.0,1500000.0,0.04,,0.96,,,,Conflict/insecurity,,,False,False,False,False,False,False,False
+UGA,UGA,Uganda,Ouganda,False,East Africa,2020,Disponible,True,IPC,45741000.0,11483953.0,0.25,2602848.0,0.23,0.4,0.38,0.17,0.05,0.0,Conflict/insecurity,,,False,False,False,False,False,False,False
+UGA,UGA,Uganda,Ouganda,False,East Africa,2021,Disponible,True,FEWS NET,45700000.0,45700000.0,1.0,2200000.0,0.05,,0.95,,,,Conflict/insecurity,,,False,False,False,False,False,False,False
+UGA,UGA,Uganda,Ouganda,False,East Africa,2022,Disponible,True,FEWS NET,44200000.0,44200000.0,1.0,2300000.0,0.05,,0.95,,,,Weather extremes,,,False,False,False,False,False,False,False
+UGA,UGA,Uganda,Ouganda,False,East Africa,2023,Disponible,True,FEWS NET,45600000.0,45600000.0,1.0,1800000.0,0.04,,0.96,,,,Weather extremes,Conflict/insecurity,Economic shocks,False,False,False,False,False,False,False
+UGA,UGA,Uganda,Ouganda,False,East Africa,2024,Disponible,True,FEWS NET,44200000.0,44200000.0,1.0,2000000.0,0.05,,0.95,,,,Weather extremes,Pests and diseases,Conflict/insecurity,False,False,False,False,False,False,False
+UGA,UGA,Uganda,Ouganda,False,East Africa,2025,Disponible,True,FEWS NET,48317300.0,48317300.0,1.0,1990000.0,0.04,,0.96,,,,Weather extremes,Pests and diseases,Conflict/insecurity,False,False,False,False,False,False,False
+ZAF,ZAF,South Africa,Afrique du Sud,False,Central & Southern Africa,2016,Disponible,True,,55000000.0,55000000.0,1.0,3900000.0,0.07,0.74,0.19,,,,Weather extremes,,,False,False,False,False,False,False,False
+ZAF,ZAF,South Africa,Afrique du Sud,False,Central & Southern Africa,2017,Disponible,True,,55900000.0,55000000.0,0.98,3900000.0,0.07,0.74,0.19,,,,Weather extremes,,,False,False,False,False,False,False,False
+ZAF,ZAF,South Africa,Afrique du Sud,False,Central & Southern Africa,2018,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+ZAF,ZAF,South Africa,Afrique du Sud,False,Central & Southern Africa,2019,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+ZAF,ZAF,South Africa,Afrique du Sud,False,Central & Southern Africa,2020,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+ZAF,ZAF,South Africa,Afrique du Sud,False,Central & Southern Africa,2021,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+ZAF,ZAF,South Africa,Afrique du Sud,False,Central & Southern Africa,2022,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+ZAF,ZAF,South Africa,Afrique du Sud,False,Central & Southern Africa,2023,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+ZAF,ZAF,South Africa,Afrique du Sud,False,Central & Southern Africa,2024,Hors périmètre GRFC,False,,,,,,,,,,,,,,,False,False,False,False,False,False,False
+ZMB,ZMB,Zambia,Zambie,False,Central & Southern Africa,2016,Disponible,True,,16767761.0,9200000.0,0.55,,0.0,0.89,0.11,0.0,0.0,0.0,Weather extremes,,,False,False,False,True,False,False,False
+ZMB,ZMB,Zambia,Zambie,False,Central & Southern Africa,2017,Disponible,True,FEWS NET,14500000.0,14500000.0,1.0,,0.0,0.93,0.07,0.0,0.0,0.0,Weather extremes,,,False,False,False,True,False,False,False
+ZMB,ZMB,Zambia,Zambie,False,Central & Southern Africa,2018,Disponible,True,IPC,17609178.0,7080214.0,0.4,1172455.0,0.17,0.54,0.28,0.12,0.05,0.0,Weather extremes,,,False,False,False,False,False,False,False
+ZMB,ZMB,Zambia,Zambie,False,Central & Southern Africa,2019,Disponible,True,IPC,17861000.0,9245232.0,0.52,2278098.0,0.24,0.43,0.33,0.2,0.04,0.0,Weather extremes,,,False,False,False,False,False,False,False
+ZMB,ZMB,Zambia,Zambie,False,Central & Southern Africa,2020,Disponible,True,IPC,17861000.0,9245232.0,0.52,2278098.0,0.24,0.42,0.33,0.2,0.04,0.0,Economic shocks,,,False,False,False,False,False,False,False
+ZMB,ZMB,Zambia,Zambie,False,Central & Southern Africa,2021,Disponible,True,IPC,18000000.0,6889816.0,0.38,1724243.0,0.25,0.38,0.36,0.22,0.03,0.0,Economic shocks,,,False,False,False,False,False,False,False
+ZMB,ZMB,Zambia,Zambie,False,Central & Southern Africa,2022,Disponible,True,IPC,18926743.0,13490313.0,0.71,1952123.0,0.14,0.37,0.49,0.14,0.0,0.0,Weather extremes,,,False,False,False,False,False,False,False
+ZMB,ZMB,Zambia,Zambie,False,Central & Southern Africa,2023,Disponible,True,IPC,19610769.0,9134417.0,0.47,2037710.0,0.23,0.35,0.42,0.22,0.01,0.0,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+ZMB,ZMB,Zambia,Zambie,False,Central & Southern Africa,2024,Disponible,True,IPC,19610769.0,17766278.0,0.91,5832342.0,0.33,0.25,0.42,0.32,0.01,0.0,Weather extremes,Pests and diseases,Economic shocks,False,False,False,False,False,False,False
+ZMB,ZMB,Zambia,Zambie,False,Central & Southern Africa,2025,Disponible,True,IPC,19610769.0,17766278.0,0.91,5832342.0,0.33,0.25,0.42,0.32,0.01,0.0,Weather extremes,Pests and diseases,Economic shocks,False,False,False,False,False,False,False
+ZWE,ZWE,Zimbabwe,Zimbabwe,False,Central & Southern Africa,2016,Disponible,True,IPC,14222991.0,9623278.0,0.68,4071532.0,0.42,0.43,0.15,0.36,0.07,0.0,Weather extremes,,,False,False,False,False,False,False,False
+ZWE,ZWE,Zimbabwe,Zimbabwe,False,Central & Southern Africa,2017,Disponible,True,IPC,14222991.0,9623278.0,0.68,4071532.0,0.42,0.43,0.15,0.36,0.07,0.0,Weather extremes,,,False,False,False,False,False,False,False
+ZWE,ZWE,Zimbabwe,Zimbabwe,False,Central & Southern Africa,2018,Disponible,True,,15052184.0,9300000.0,0.62,1900000.0,0.2,,0.8,,,,Economic shocks,,,False,False,False,False,False,False,False
+ZWE,ZWE,Zimbabwe,Zimbabwe,False,Central & Southern Africa,2019,Disponible,True,IPC,14645000.0,9420663.0,0.64,3580214.0,0.38,0.34,0.28,0.26,0.12,0.0,Economic shocks,,,False,False,False,False,False,False,False
+ZWE,ZWE,Zimbabwe,Zimbabwe,False,Central & Southern Africa,2020,Disponible,True,IPC,14645000.0,9706118.0,0.66,4341420.0,0.45,0.27,0.29,0.34,0.11,0.0,Economic shocks,,,False,False,False,False,False,False,False
+ZWE,ZWE,Zimbabwe,Zimbabwe,False,Central & Southern Africa,2021,Disponible,True,IPC,15557469.0,9706118.0,0.62,3380232.0,0.35,0.33,0.32,0.27,0.08,0.0,Economic shocks,,,False,False,False,False,False,False,False
+ZWE,ZWE,Zimbabwe,Zimbabwe,False,Central & Southern Africa,2022,Disponible,True,FEWS NET,15300000.0,15300000.0,1.0,3000000.0,0.2,,0.8,,,,Economic shocks,,,False,False,False,False,False,False,False
+ZWE,ZWE,Zimbabwe,Zimbabwe,False,Central & Southern Africa,2023,Disponible,True,FEWS NET,15400000.0,15400000.0,1.0,3500000.0,0.23,,0.77,,,,Economic shocks,Weather extremes,,False,False,False,False,False,False,False
+ZWE,ZWE,Zimbabwe,Zimbabwe,False,Central & Southern Africa,2024,Disponible,True,FEWS NET,15675158.0,15675158.0,1.0,4990000.0,0.32,,0.68,,,,Weather extremes,Economic shocks,,False,False,False,False,False,False,False
+ZWE,ZWE,Zimbabwe,Zimbabwe,False,Central & Southern Africa,2025,Disponible,True,FEWS NET,15675158.0,15675158.0,1.0,5990000.0,0.38,,0.62,,,,Weather extremes,Economic shocks,,False,False,False,False,False,False,False

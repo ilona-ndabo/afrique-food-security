@@ -1,6 +1,8 @@
 # Insécurité alimentaire aiguë en Afrique (GRFC 2016-2025)
 
 Projet data : Excel brut -> DuckDB -> dbt -> application Streamlit, orchestré par Airflow et documenté avec dbt docs.
+Une analyse exploratoire en pandas (nettoyage justifié, distributions, corrélations) est dans un notebook, et
+ses cinq conclusions principales sont dans [`INSIGHTS.md`](INSIGHTS.md).
 
 ```
 data/raw/grfc_afi_database_...xlsx      fichier source (GRFC)
@@ -28,8 +30,11 @@ dbt docs  (static_index.html)           catalogue de données
 | `dags/grfc_pipeline.py` | DAG Airflow : ingestion, dbt seed, run, test, docs |
 | `scripts/ingest_grfc.py` | Charge l'Excel dans DuckDB (schéma `raw`) |
 | `dbt_project/` | Modèles, seeds, tests et documentation dbt |
-| `app/streamlit_app.py` | Application Streamlit |
+| `app/streamlit_app.py` | Application Streamlit (7 onglets, filtre « indicateur ») |
+| `notebooks/01_nettoyage_et_eda.ipynb` | Nettoyage pandas, outliers, analyse exploratoire, corrélations, export CSV |
+| `INSIGHTS.md` | Cinq conclusions chiffrées et précautions de lecture |
 | `data/raw/` | Fichier Excel source |
+| `data/processed/grfc_afrique_clean.csv` | Données africaines nettoyées (export du notebook) |
 | `data/warehouse.duckdb` | Base DuckDB (créée par le pipeline) |
 
 ## Installation
@@ -91,9 +96,28 @@ Variables facultatives : `PIPELINE_PYTHON` (interpréteur avec duckdb, pandas, o
 streamlit run app/streamlit_app.py
 ```
 
+Sept onglets : vue d'ensemble (carte, évolution), pays, facteurs de crise, **distribution** (histogramme, box plot,
+valeurs aberrantes), **corrélations** (matrice Spearman ou Pearson, nuage de points), qualité des données et données.
+Le filtre **Indicateur** de la barre latérale choisit entre la **proportion** (% de la population analysée) et
+l'**effectif** (nombre de personnes) : le premier compare les pays à égalité, le second mesure l'ampleur humanitaire,
+et les deux ne classent pas les pays de la même façon (voir `INSIGHTS.md`).
+
 La carte utilise des fonds de carte chargés depuis Internet par Plotly : une connexion est nécessaire pour
 l'afficher. DuckDB n'accepte qu'un seul processus en écriture : ne lancez pas le pipeline pendant que
 quelqu'un consulte l'application.
+
+## Notebook d'analyse
+
+```bash
+pip install -r requirements-notebook.txt      # ajoute jupyterlab, matplotlib, seaborn, scipy
+jupyter lab notebooks/01_nettoyage_et_eda.ipynb
+```
+
+Il lit l'Excel brut et fait en pandas : `info()`, `describe()`, valeurs manquantes, nettoyage des types et des
+libellés, imputation justifiée et limitée, valeurs aberrantes (IQR et Z-score), puis l'analyse exploratoire
+(statistiques descriptives, distributions, évolution, top et flop 10, comparaison régionale, corrélations).
+Il exporte `data/processed/grfc_afrique_clean.csv` et **vérifie que son nettoyage donne les mêmes données que dbt**
+(si la base DuckDB existe, c'est-à-dire après avoir lancé le pipeline).
 
 ## Catalogue de données (dbt docs)
 
@@ -111,7 +135,10 @@ dbt docs serve --profiles-dir .          # http://localhost:8080 (changez --port
 ## Choix de nettoyage (à connaître)
 
 - **Aucune donnée n'est inventée** : les valeurs non numériques (« - », « N/A », « merged with Phase 2 ») deviennent
-  des valeurs manquantes.
+  des valeurs manquantes. Le notebook n'impute que ce qui peut être reconstitué sans hypothèse (population totale
+  interpolée entre deux années connues, 10 cellules, toutes sur des lignes sans estimation) ; la variable principale
+  n'est jamais imputée.
+- **Valeurs aberrantes marquées, pas supprimées** : ce sont des situations réelles et graves (Soudan du Sud, Soudan).
 - **Pas d'Afrique du Nord** : l'Égypte, l'Algérie, le Maroc, la Tunisie et la Libye sont dans la région MENA du GRFC.
   Le projet couvre 48 pays d'Afrique de l'Ouest, de l'Est, centrale et australe.
 - **Noms de pays** corrigés depuis la table `dbt_project/seeds/country_names.csv` (accents corrompus dans la source).
