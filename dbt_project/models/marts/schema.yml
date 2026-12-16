@@ -1,0 +1,125 @@
+version: 2
+
+models:
+  - name: fct_food_insecurity_africa
+    description: >
+      Table principale de l'application : une ligne par pays africain (48 pays) et par année de référence
+      (2016 à 2025), plus un groupe "réfugiés" pour le Congo. Contient la population en phase 3 ou plus,
+      la répartition par phase, la méthode, le statut de disponibilité et les facteurs de crise (en anglais et en français).
+      Attention : la couverture varie selon les années et les pays, beaucoup de lignes n'ont pas d'estimation
+      (voir `has_phase3plus_estimate`). L'année 2025 est partielle.
+    meta:
+      owner: "Équipe projet"
+      consumers: ["Application Streamlit"]
+    columns:
+      - name: entity_year_key
+        description: Clé unique entité + année.
+        tests:
+          - unique
+          - not_null
+      - name: iso3
+        description: Code pays ISO3.
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('country_names')
+                field: iso3
+      - name: country_name_en
+        description: Nom du pays en anglais.
+      - name: country_name_fr
+        description: Nom du pays en français.
+      - name: is_refugee_entity
+        description: Vrai pour le groupe "Congo - refugees". À exclure des totaux pour éviter les doubles comptages.
+      - name: sub_region
+        description: West Africa, East Africa ou Central & Southern Africa.
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['West Africa', 'East Africa', 'Central & Southern Africa']
+      - name: year_of_reference
+        description: Année de référence de l'analyse.
+        tests:
+          - not_null
+      - name: data_status
+        description: Disponible, Indisponible ou Hors périmètre GRFC.
+      - name: has_phase3plus_estimate
+        description: Vrai si une proportion en phase 3 ou plus est renseignée pour cette ligne.
+      - name: population_analysed
+        description: Population couverte par l'analyse.
+      - name: phase3plus_n
+        description: Effectif de la population en phase 3 ou plus.
+      - name: phase3plus_share
+        description: Proportion de la population en phase 3 ou plus (0 à 1).
+      - name: primary_driver
+        description: Facteur principal de la crise (anglais).
+      - name: primary_driver_fr
+        description: Facteur principal de la crise (français).
+
+  - name: agg_region_year
+    description: >
+      Population en phase 3 ou plus par sous-région et par année, plus une ligne "Africa (total)".
+      La proportion est le total des personnes en phase 3 ou plus divisé par le total des populations analysées,
+      uniquement pour les pays ayant une estimation. Le nombre de pays varie selon les années (`n_countries_with_data`),
+      donc les évolutions dans le temps sont à lire avec prudence. Les groupes de réfugiés sont exclus.
+    columns:
+      - name: sub_region
+        description: Sous-région, ou "Africa (total)" pour l'ensemble.
+        tests:
+          - not_null
+      - name: year_of_reference
+        description: Année de référence.
+        tests:
+          - not_null
+      - name: n_countries_with_data
+        description: Nombre de pays avec estimation cette année-là.
+      - name: phase3plus_n
+        description: Total des personnes en phase 3 ou plus.
+      - name: population_analysed
+        description: Total des populations analysées.
+      - name: phase3plus_share
+        description: Proportion en phase 3 ou plus (0 à 1).
+
+  - name: agg_driver_year
+    description: >
+      Pour chaque facteur principal de crise et chaque année : nombre de pays concernés et total des personnes
+      en phase 3 ou plus. Les groupes de réfugiés sont exclus.
+    columns:
+      - name: primary_driver
+        description: Facteur principal (anglais).
+        tests:
+          - not_null
+      - name: primary_driver_fr
+        description: Facteur principal (français).
+      - name: year_of_reference
+        description: Année de référence.
+      - name: n_countries
+        description: Nombre de pays dont c'est le facteur principal.
+      - name: phase3plus_n
+        description: Total des personnes en phase 3 ou plus dans ces pays (hors valeurs manquantes).
+
+seeds:
+  - name: country_names
+    description: Table de correspondance des 48 pays africains du GRFC, avec noms corrigés en anglais et en français.
+    columns:
+      - name: iso3
+        description: Code pays ISO3.
+        tests:
+          - unique
+          - not_null
+      - name: country_name_en
+        description: Nom en anglais.
+      - name: country_name_fr
+        description: Nom en français.
+
+  - name: driver_labels
+    description: Libellés français des facteurs de crise.
+    columns:
+      - name: driver_en
+        description: Facteur de crise (anglais).
+        tests:
+          - unique
+          - not_null
+      - name: driver_fr
+        description: Facteur de crise (français).

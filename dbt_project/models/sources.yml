@@ -1,0 +1,32 @@
+version: 2
+
+sources:
+  - name: raw
+    description: >
+      Données brutes chargées par le script `scripts/ingest_grfc.py` (tâche `ingest_grfc` du DAG Airflow).
+      Aucune transformation : toutes les colonnes sont en texte, telles qu'elles figurent dans le fichier Excel.
+    tables:
+      - name: grfc_afi
+        description: >
+          Base de données GRFC (Global Report on Food Crises) sur l'insécurité alimentaire aiguë,
+          éditions 2017 à 2025 (mise à jour de septembre), années de référence 2016 à 2025.
+          Une ligne par pays (ou groupe de population) et par année de référence, pour toutes les régions du monde.
+          Les classifications utilisées sont l'IPC (Integrated Food Security Phase Classification)
+          et le CH (Cadre Harmonisé), complétées par d'autres sources (FEWS NET, CARI, etc.).
+        meta:
+          owner: "Équipe projet"
+          source_file: "grfc_afi_database_2016-2025_september_update.xlsx"
+          licence: "À vérifier auprès du GRFC avant toute publication"
+        columns:
+          - name: iso3
+            description: Code pays ISO 3166-1 alpha-3.
+          - name: country_raw
+            description: Nom du pays tel qu'écrit dans le fichier (certains accents sont corrompus, ex. "CÙte d'Ivoire").
+          - name: region
+            description: Région GRFC (WEST AFRICA, EAST AFRICA, CS AFRICA, MENA, ASIA, LAC, EU).
+          - name: year_of_reference
+            description: Année de référence de l'analyse (texte dans la table brute).
+          - name: phase3plus_pct
+            description: Proportion de la population en phase 3 ou plus (crise ou pire), entre 0 et 1.
+          - name: primary_driver
+            description: Facteur principal de la crise, avec des graphies variables selon les lignes.

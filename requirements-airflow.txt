@@ -1,0 +1,7 @@
+# À installer dans un environnement Python séparé de celui de dbt / Streamlit
+# (Airflow a beaucoup de dépendances et peut entrer en conflit).
+# Airflow ne fonctionne pas nativement sous Windows : utilisez WSL2 ou Docker.
+apache-airflow>=3.0
+duckdb>=1.4
+pandas>=2.2
+openpyxl>=3.1

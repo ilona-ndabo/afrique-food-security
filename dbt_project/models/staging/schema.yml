@@ -1,0 +1,106 @@
+version: 2
+
+models:
+  - name: stg_grfc_afi
+    description: >
+      Données GRFC nettoyées et typées, toutes régions du monde.
+      Nettoyage appliqué : suppression des espaces, conversion des textes non numériques
+      ("-", "N/A", "merged with Phase 2"...) en valeurs manquantes, uniformisation des facteurs de crise,
+      correction des noms de pays africains (accents), indicateur de groupe "réfugiés" et d'appartenance à l'Afrique.
+      La proportion de population est exprimée entre 0 et 1.
+    columns:
+      - name: entity_key
+        description: >
+          Identifiant de l'entité analysée : code ISO3, suffixé par le groupe quand le nom d'origine en contient un
+          (ex. COG et COG-REFUGEES : le Congo a deux lignes par an, le pays et ses réfugiés, avec le même code COG).
+      - name: entity_year_key
+        description: Clé unique entité + année de référence.
+        tests:
+          - unique
+          - not_null
+      - name: iso3
+        description: Code pays ISO 3166-1 alpha-3.
+        tests:
+          - not_null
+      - name: country_name_raw
+        description: Nom d'origine dans le fichier source (peut contenir des caractères corrompus).
+      - name: country_name_en
+        description: Nom du pays en anglais (corrigé pour l'Afrique).
+      - name: country_name_fr
+        description: Nom du pays en français (corrigé pour l'Afrique).
+      - name: is_refugee_entity
+        description: Vrai si la ligne concerne un groupe de réfugiés plutôt que le pays.
+      - name: region_code
+        description: Région GRFC d'origine.
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['WEST AFRICA', 'EAST AFRICA', 'CS AFRICA', 'MENA', 'ASIA', 'LAC', 'EU']
+      - name: sub_region
+        description: Région lisible (West Africa, East Africa, Central & Southern Africa, etc.).
+      - name: is_africa
+        description: >
+          Vrai pour les trois régions africaines du GRFC. L'Afrique du Nord (Égypte, Algérie, Maroc, Tunisie, Libye)
+          fait partie de la région MENA du GRFC et n'est donc pas incluse.
+      - name: grfc_edition
+        description: Édition du rapport GRFC ("2025 MYU" désigne la mise à jour de mi-année).
+      - name: year_of_reference
+        description: Année de référence de l'analyse.
+        tests:
+          - not_null
+      - name: is_selected_in_grfc
+        description: Vrai si le pays fait partie du périmètre d'analyse de l'édition.
+      - name: is_data_available
+        description: Vrai (Y), faux (N) ou vide si le pays n'est pas dans le périmètre.
+      - name: data_status
+        description: Disponible, Indisponible ou Hors périmètre GRFC.
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Disponible', 'Indisponible', 'Hors périmètre GRFC']
+      - name: methodology
+        description: Méthode d'analyse (IPC, CH, FEWS NET, CARI, etc.) ou "Data gap".
+      - name: is_data_gap
+        description: Vrai si la source indique explicitement un manque de données.
+      - name: analysis_period
+        description: Période d'analyse, en texte libre (ex. "Oct 2019-Feb 2020").
+      - name: total_population
+        description: Population totale du pays.
+      - name: population_analysed
+        description: Population couverte par l'analyse.
+      - name: share_population_analysed
+        description: Part de la population totale couverte par l'analyse (0 à 1).
+      - name: phase3plus_n
+        description: Effectif de la population en phase 3 ou plus (crise, urgence ou famine).
+      - name: phase3plus_share
+        description: Proportion de la population en phase 3 ou plus (0 à 1).
+      - name: phase3plus_lower_n
+        description: Borne basse de l'effectif en phase 3 ou plus, quand elle est fournie.
+      - name: phase3plus_lower_share
+        description: Borne basse de la proportion en phase 3 ou plus, quand elle est fournie.
+      - name: phase1_share
+        description: Proportion en phase 1 (minimale). Vide quand les phases 1 et 2 sont fusionnées.
+      - name: phase2_share
+        description: Proportion en phase 2 (sous tension). Vide quand les phases 1 et 2 sont fusionnées.
+      - name: phase3_share
+        description: Proportion en phase 3 (crise).
+      - name: phase4_share
+        description: Proportion en phase 4 (urgence).
+      - name: phase5_share
+        description: Proportion en phase 5 (catastrophe ou famine).
+      - name: is_phase1_2_merged
+        description: Vrai si la source regroupe les phases 1 et 2 dans une même colonne.
+      - name: primary_driver
+        description: Facteur principal de la crise (Conflict/insecurity, Weather extremes, Economic shocks, Pests and diseases, Other).
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Conflict/insecurity', 'Weather extremes', 'Economic shocks', 'Pests and diseases', 'Other']
+      - name: secondary_driver
+        description: Deuxième facteur de la crise, même vocabulaire que le facteur principal.
+      - name: tertiary_driver
+        description: Troisième facteur de la crise, même vocabulaire que le facteur principal.
+      - name: source_file
+        description: Nom du fichier Excel chargé.
+      - name: ingested_at
+        description: Date et heure UTC du chargement dans DuckDB.

@@ -1,0 +1,11 @@
+data/warehouse.duckdb
+data/warehouse.duckdb.wal
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+logs/
+__pycache__/
+*.pyc
+.venv/
+venv/
+airflow_home/

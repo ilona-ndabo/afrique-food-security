@@ -1,0 +1,8 @@
+afrique_food_security:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      # Chemin de la base DuckDB (modifiable avec la variable d'environnement DUCKDB_PATH)
+      path: "{{ env_var('DUCKDB_PATH', '../data/warehouse.duckdb') }}"
+      threads: 2

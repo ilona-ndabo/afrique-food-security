@@ -1,0 +1,2 @@
+#Version exacte de duckdb
+duckdb>=1.4
